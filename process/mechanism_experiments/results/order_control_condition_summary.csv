@@ -1,0 +1,9 @@
+naming,node_order,edge_order,order_code,n_runs,reward,success,unusable
+names_naming,optimal,optimal,OO,90,0.9372089947089947,0.7888888888888889,0.0
+names_naming,optimal,sorted,OS,90,0.8769973544973545,0.6444444444444445,0.0
+names_naming,sorted,optimal,SO,89,0.7624799357945424,0.3146067415730337,0.0
+names_naming,sorted,sorted,SS,88,0.7015827922077922,0.29545454545454547,0.0
+random_naming,optimal,optimal,OO,90,0.9498677248677249,0.7777777777777778,0.0
+random_naming,optimal,sorted,OS,90,0.9119708994708995,0.7222222222222222,0.0
+random_naming,sorted,optimal,SO,90,0.8240079365079366,0.5,0.0
+random_naming,sorted,sorted,SS,89,0.7958400214018192,0.4157303370786517,0.0

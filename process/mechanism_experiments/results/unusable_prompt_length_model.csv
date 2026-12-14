@@ -1,0 +1,2 @@
+condition,n_runs,n_unusable,within_stratum_prompt_token_sd,risk_difference_per_1sd,ci_low,ci_high,cluster_robust_p
+names_naming,898,100,13.739946446925812,0.0032373929201975223,-0.019687611562897063,0.026162397403292105,0.7819493477553249

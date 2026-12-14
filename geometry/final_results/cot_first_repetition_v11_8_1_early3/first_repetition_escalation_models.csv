@@ -1,0 +1,4 @@
+model_id,subset,outcome,formula,n_rows,event_rate,status,optim_message,n_graphs,n_conditions
+escalation::people_only,first_exact_repetition_traces,loop_detected,loop_detected ~ is_people + first_exact_repetition_fraction + z_total_rewards + z_grid_nodes,1128,0.06914893617021277,ok,Optimization terminated successfully.,90,10
+escalation::task_spread,first_exact_repetition_traces,loop_detected,loop_detected ~ is_people + trace_z_task_context_spread + first_exact_repetition_fraction + z_total_rewards + z_grid_nodes,798,0.06766917293233082,ok,Optimization terminated successfully.,70,10
+escalation::interaction,first_exact_repetition_traces,loop_detected,loop_detected ~ is_people + trace_z_task_context_spread + trace_z_task_context_spread_x_people + first_exact_repetition_fraction + z_total_rewards + z_grid_nodes,798,0.06766917293233082,ok,Optimization terminated successfully.,70,10

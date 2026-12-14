@@ -1,0 +1,12 @@
+{
+  "family": "no_path",
+  "iterations": 2000,
+  "n_recorded": 888,
+  "n_usable": 756,
+  "no_path": 0.14864864864864866,
+  "objective": 5.031103820793645,
+  "reward_all": 0.644747425997426,
+  "reward_completed": 0.7573223733938019,
+  "seed": 42,
+  "success": 0.2882882882882883
+}

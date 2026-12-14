@@ -1,0 +1,23 @@
+{
+  "source": "graph",
+  "backend": "tfidf",
+  "model": null,
+  "device": "auto",
+  "seed": 42,
+  "n_contexts": 10971,
+  "n_items": 144,
+  "sets": [
+    "numbers",
+    "people",
+    "places"
+  ],
+  "representations": [
+    "sentence",
+    "masked_target",
+    "masked_all"
+  ],
+  "max_contexts_per_item": 100,
+  "min_contexts_per_item": 2,
+  "clusters": 10,
+  "neighbours": 10
+}

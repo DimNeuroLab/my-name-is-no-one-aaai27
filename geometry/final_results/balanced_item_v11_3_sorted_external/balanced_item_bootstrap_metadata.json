@@ -1,0 +1,21 @@
+{
+  "source_multidimensional_dir": "<DATA_ROOT>/thinkahead_results/confirmatory_multidimensional_v11_2_sorted_external",
+  "models": [
+    "primary_task_spread",
+    "geometry_adjusted",
+    "fully_adjusted_previous_dimensions",
+    "fully_adjusted_plus_external_metrics"
+  ],
+  "sampling_mode": "balanced_subset",
+  "small_set": "people",
+  "small_set_items": 12,
+  "large_set": "numbers",
+  "large_set_items": 42,
+  "items_per_set_per_replicate": 12,
+  "repetitions": 2000,
+  "jobs_requested": -1,
+  "workers_used": 128,
+  "seed": 42,
+  "outcome": "planning_decision_correct",
+  "interpretation": "balanced_subset repeatedly includes all items from the smaller set and an equal-sized without-replacement sample from the larger set. balanced_cluster_bootstrap resamples equal numbers of item clusters with replacement from both sets."
+}

@@ -1,0 +1,11 @@
+model_id,subset,formula,n_risk_rows,traces,clusters,events,status,event_kind
+first_exact::people_only,pooled,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + is_people + z_total_rewards + z_grid_nodes",41781,1672,886,1128,ok,exact
+first_exact::task_spread,pooled,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + is_people + trace_z_task_context_spread + z_total_rewards + z_grid_nodes",29912,1263,692,798,ok,exact
+first_exact::task_spread_set_interaction,pooled,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + is_people + trace_z_task_context_spread + trace_z_task_context_spread_x_people + z_total_rewards + z_grid_nodes",29912,1263,692,798,ok,exact
+first_exact::task_spread::people,people,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + trace_z_task_context_spread + z_total_rewards + z_grid_nodes",14224,571,571,411,ok,exact
+first_exact::task_spread::numbers,numbers,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + trace_z_task_context_spread + z_total_rewards + z_grid_nodes",15688,692,692,387,unstable,exact
+first_transition::people_only,pooled,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + is_people + z_total_rewards + z_grid_nodes",44243,1672,886,1548,unstable,transition
+first_transition::task_spread,pooled,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + is_people + trace_z_task_context_spread + z_total_rewards + z_grid_nodes",32621,1263,692,1148,unstable,transition
+first_transition::task_spread_set_interaction,pooled,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + is_people + trace_z_task_context_spread + trace_z_task_context_spread_x_people + z_total_rewards + z_grid_nodes",32621,1263,692,1148,unstable,transition
+first_transition::task_spread::people,people,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + trace_z_task_context_spread + z_total_rewards + z_grid_nodes",14562,571,571,544,unstable,transition
+first_transition::task_spread::numbers,numbers,"event ~ bs(log_risk_step, df=4, degree=3, include_intercept=False) + trace_z_task_context_spread + z_total_rewards + z_grid_nodes",18059,692,692,604,unstable,transition

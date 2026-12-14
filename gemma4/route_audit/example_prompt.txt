@@ -1,0 +1,97 @@
+Trial X5Y50011011111111101111011011111111111111011S22R5_10_13_16_18_20_, prompt 0 (adjacency format), standard order. Only the graph part of the prompt is shown.
+
+===== NUMBERS (random_naming) =====
+G describes a graph among nodes 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23.
+
+Start Node: 3
+Reward Nodes: 9, 12, 14, 15, 18
+
+The edges in G are:
+0: [11, 20]
+1: [2, 18, 19]
+2: [1, 4]
+3: [10, 13, 21]
+4: [2, 16, 19]
+5: [11, 16]
+6: [14, 23]
+7: [8, 15, 22]
+8: [7, 11]
+9: [13, 17, 21]
+10: [3, 12]
+11: [0, 5, 8, 15]
+12: [10, 13, 18]
+13: [3, 9, 12, 22]
+14: [6, 17]
+15: [7, 11, 17]
+16: [4, 5]
+17: [9, 14, 15, 23]
+18: [1, 12, 22]
+19: [1, 4, 22]
+20: [0, 23]
+21: [3, 9]
+22: [7, 13, 18, 19]
+23: [6, 17, 20]
+
+===== NAMES, NEW: numbers' order (names_numeric_order_naming) =====
+G describes a graph among nodes Levi, Avery, Daniel, James, Elizabeth, Grayson, Joseph, Harper, Henry, David, Owen, Emily, Isaac, Michael, Gianna, Grace, Ethan, Alexander, Madison, Mia, Hazel, Liam, Riley, Elijah.
+
+Start Node: James
+Reward Nodes: David, Isaac, Gianna, Grace, Madison
+
+The edges in G are:
+Levi: [Emily, Hazel]
+Avery: [Daniel, Madison, Mia]
+Daniel: [Avery, Elizabeth]
+James: [Owen, Michael, Liam]
+Elizabeth: [Daniel, Ethan, Mia]
+Grayson: [Emily, Ethan]
+Joseph: [Gianna, Elijah]
+Harper: [Henry, Grace, Riley]
+Henry: [Harper, Emily]
+David: [Michael, Alexander, Liam]
+Owen: [James, Isaac]
+Emily: [Levi, Grayson, Henry, Grace]
+Isaac: [Owen, Michael, Madison]
+Michael: [James, David, Isaac, Riley]
+Gianna: [Joseph, Alexander]
+Grace: [Harper, Emily, Alexander]
+Ethan: [Elizabeth, Grayson]
+Alexander: [David, Gianna, Grace, Elijah]
+Madison: [Avery, Isaac, Riley]
+Mia: [Avery, Elizabeth, Riley]
+Hazel: [Levi, Elijah]
+Liam: [James, David]
+Riley: [Harper, Michael, Madison, Mia]
+Elijah: [Joseph, Alexander, Hazel]
+
+===== NAMES, OLD: alphabetical (names_naming) =====
+G describes a graph among nodes Alexander, Avery, Daniel, David, Elijah, Elizabeth, Emily, Ethan, Gianna, Grace, Grayson, Harper, Hazel, Henry, Isaac, James, Joseph, Levi, Liam, Madison, Mia, Michael, Owen, Riley.
+
+Start Node: James
+Reward Nodes: David, Gianna, Grace, Isaac, Madison
+
+The edges in G are:
+Alexander: [David, Elijah, Gianna, Grace]
+Avery: [Daniel, Madison, Mia]
+Daniel: [Avery, Elizabeth]
+David: [Alexander, Liam, Michael]
+Elijah: [Alexander, Hazel, Joseph]
+Elizabeth: [Daniel, Ethan, Mia]
+Emily: [Grace, Grayson, Henry, Levi]
+Ethan: [Elizabeth, Grayson]
+Gianna: [Alexander, Joseph]
+Grace: [Alexander, Emily, Harper]
+Grayson: [Emily, Ethan]
+Harper: [Grace, Henry, Riley]
+Hazel: [Elijah, Levi]
+Henry: [Emily, Harper]
+Isaac: [Madison, Michael, Owen]
+James: [Liam, Michael, Owen]
+Joseph: [Elijah, Gianna]
+Levi: [Emily, Hazel]
+Liam: [David, James]
+Madison: [Avery, Isaac, Riley]
+Mia: [Avery, Elizabeth, Riley]
+Michael: [David, Isaac, James, Riley]
+Owen: [Isaac, James]
+Riley: [Harper, Madison, Mia, Michael]

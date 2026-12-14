@@ -1,0 +1,22 @@
+claim_id	output_file	selection	expected
+benchmark_gpt41_direct	core_benchmark/data/perf_summary.csv	gpt-4.1 Predict	56.9173 percent reward
+benchmark_gpt41_cot	core_benchmark/data/perf_summary.csv	gpt-4.1 CoT	76.2730 percent reward
+high_powered_names	results/high_powered_call_accounting.csv	Names	63.8241 percent reward; 100/898 without usable path
+factorial_cells	results/factorial_12_cells.csv	all rows	12 representation cells and recorded call counts
+trajectory	process/mechanism_experiments/results/trace_comparisons.csv	candidate metrics	invalidity .078/.074; recurrence .239/.323; change .706/.646
+prefix_prediction	process/mechanism_experiments/results/unified_early_prediction_metrics.csv	768 and 1024	reward-rank gains .043/.061; failure-AUC gains .071/.079
+serialization_recurrence	process/mechanism_experiments/results/order_trace_factorial_contrasts.csv	aligned row main effects	-.244 Numeric; -.401 Names; 86 complete graphs
+geometry	geometry/final_results/confirmatory_multidimensional_v11_2_sorted_external/multidimensional_task_spread_comparison.csv	primary task spread	beta -.227; OR .797
+exact_recurrence	geometry/final_results/cot_first_repetition_v11_8_1_early3/first_repetition_pair_bootstrap.csv	first exact repetition	16.41 percentage-point matched gap
+static_assignment	controls/static_assignment_geometry/final_results/regression_results.csv	valid assignment tests	180 tests; min within-outcome Holm .1874; global Holm 1.0
+intervention	trace_intervention/results/cell_means.csv	state summary and cue branches	recurrence .243 to .135; Names true-cue inclusion +22.2 points
+bounded_planner	countermodels/bounded_search/results/M3/final_ranking.csv	rank 1	64.435 percent reward; 7.778 percent no path
+heldout_countermodel	countermodels/bounded_search/results/M7/cv_summary.csv	selected mechanism reward	R2 -2.458
+fixed_plan	countermodels/fixed_plan/results/symbolic_cv_metrics.csv	Names truncation	rho .441; AUC .753
+neutral_serialization_diagnostics	process/mechanism_experiments/results/neutral_serialization_outcome_associations.csv	four ordering measures over 90 matched graph means	no Holm-corrected association; negative reward point estimate in all ten task descriptions and both stored renderings
+token_logprob_legal_mass	controls/token_logprobs/final_results/paired_tests.csv	mean_adjacency_mass	.9937855 Names; .9955399 Numeric; paired difference -.0019044; Holm p .5698
+m1_outcome_countermodel	countermodels/bounded_search/results/M1/model_comparison.csv	combined	11.3739 percent no path; 63.5268 percent reward; 71.6795 percent completed reward; 27.1396 percent success
+m4_representation_transform	countermodels/bounded_search/results/M4/final_ranking.csv	rank 1	76.2262 to 63.3261 percent reward; completed reward -4.9844 points; no path +.1111; graph rho .4659
+m5_both_noisy	countermodels/bounded_search/results/M5/final_ranking.csv	rank 1	76.3267 to 61.9200 percent reward; no path .0056 to .1130; graph rho .3849
+m6_dynamic_countermodels	countermodels/bounded_search/results/M6/aggregate_ranking.csv	rank 1	44.2848 percent reward; 5.1852 percent success; held-out reward R2 -.9386
+factorial_paired_contrasts	results/factorial_paired_contrasts.csv	four GPT-4.1 CoT ordering cells	paired Names-minus-Numeric differences -9.01/-5.96/-3.50/-1.27 points; n 87/89/90/90

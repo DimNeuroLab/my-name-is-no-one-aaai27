@@ -1,0 +1,10 @@
+naming,outcome,runs
+names_naming,ok,573
+names_naming,trace_shorter_than_budget,147
+names_naming,no_stored_trace,100
+names_naming,no_candidate_path_in_prefix,47
+names_naming,no_verified_walk_in_prefix,31
+random_naming,ok,544
+random_naming,trace_shorter_than_budget,235
+random_naming,no_candidate_path_in_prefix,65
+random_naming,no_verified_walk_in_prefix,44

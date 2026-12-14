@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+_reproduced_*/
+core_benchmark/analysis/data/
+core_benchmark/analysis/plots/
+core_benchmark/plots/
+core_benchmark/analysis/mechanism_experiments/results
+controls/shared_order/recomputed/
+gemma4/route_audit/recomputed/

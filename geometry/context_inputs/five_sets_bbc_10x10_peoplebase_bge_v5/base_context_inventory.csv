@@ -1,0 +1,6 @@
+source,base_set,set,contexts,base_contexts,items
+counterfactual_reasoning,people,colors,120,120,12
+counterfactual_reasoning,people,numbers,480,478,48
+counterfactual_reasoning,people,objects,150,149,15
+counterfactual_reasoning,people,people,170,170,17
+counterfactual_reasoning,people,places,220,220,22

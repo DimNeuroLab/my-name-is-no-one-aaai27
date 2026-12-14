@@ -1,0 +1,11 @@
+source,base_set,set,reasoning_style,contexts,unique_surface_contexts,unique_base_contexts,median_tokens,p10_tokens,p90_tokens,duplicate_surface_fraction
+counterfactual_reasoning,people,colors,prose,120,117,120,11.0,7.0,19.10000000000001,0.025000000000000022
+counterfactual_reasoning,people,numbers,prose,480,472,478,10.0,7.0,19.0,0.01666666666666672
+counterfactual_reasoning,people,objects,prose,150,146,149,11.0,6.9,18.099999999999994,0.026666666666666616
+counterfactual_reasoning,people,people,prose,170,165,170,10.0,6.0,18.099999999999994,0.02941176470588236
+counterfactual_reasoning,people,places,prose,220,219,220,10.0,7.0,19.0,0.004545454545454519
+generic_corpus,,colors,,120,114,115,23.0,13.0,33.10000000000001,0.050000000000000044
+generic_corpus,,numbers,,480,387,394,24.0,16.0,34.0,0.19374999999999998
+generic_corpus,,objects,,150,146,150,25.0,16.0,36.099999999999994,0.026666666666666616
+generic_corpus,,people,,170,164,168,24.0,16.0,34.0,0.03529411764705881
+generic_corpus,,places,,220,207,216,24.0,15.0,35.0,0.05909090909090908

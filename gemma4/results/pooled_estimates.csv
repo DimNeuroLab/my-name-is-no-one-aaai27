@@ -1,0 +1,10 @@
+contrast,unit,estimate,ci_lo,ci_hi,conditions_lower,conditions_higher
+NamesNumOrder-Numeric,A conditions (bootstrap over 13 conditions),-6.4449,-9.1196,-4.1036,12,1
+NamesNumOrder-Numeric,"C maps (bootstrap over 90 maps, conditions fixed)",-6.4449,-8.169,-4.7513,12,1
+NamesNumOrder-Numeric,E crossed mixed model (1|map)+(1|condition),-6.4449,-9.2606,-3.6291,12,1
+Names-Numeric,A conditions (bootstrap over 13 conditions),-8.7037,-12.3132,-5.6648,13,0
+Names-Numeric,"C maps (bootstrap over 90 maps, conditions fixed)",-8.7037,-10.5297,-6.8253,13,0
+Names-Numeric,E crossed mixed model (1|map)+(1|condition),-8.7037,-12.4019,-5.0056,13,0
+NamesNumOrder-Names,A conditions (bootstrap over 13 conditions),2.2589,0.685,3.9869,4,9
+NamesNumOrder-Names,"C maps (bootstrap over 90 maps, conditions fixed)",2.2589,0.5704,3.9761,4,9
+NamesNumOrder-Names,E crossed mixed model (1|map)+(1|condition),2.2589,0.2176,4.3001,4,9

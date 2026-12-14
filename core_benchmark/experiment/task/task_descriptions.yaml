@@ -1,0 +1,50 @@
+"0": |
+  You are given a graph consisting of nodes connected by edges. 
+  Your task is to determine a continuous path that starts at the Start Node and visits every Reward Node exactly once. 
+  The path must only follow existing edges and must not visit any node more than once.
+
+"1": |
+  Determine a continuous path in a graph of nodes adhering to the following rules:
+    - Start at the Start Node.
+    - Visit every Reward Node exactly once.
+    - Move only along edges between directly connected nodes.
+    - Do not revisit any node.
+
+"2": |
+  This task requires building a path across a graph of nodes. Your path should start at the Start Node, include all Reward Nodes exactly once, and follow only valid edges. Never visit the same node twice.
+
+"3": |
+  Graph task: start at the Start Node and construct a path that visits all Reward Nodes exactly once. Move only along edges and do not revisit any node.
+
+"4": |
+  Determine a path in a graph of nodes according to the following rules: 
+    1. Begin at the Start Node. 
+    2. Include every Reward Node exactly once. 
+    3. Each node appears only once. 
+    4. Moves allowed only along edges connecting nodes.
+
+"5": |
+  You are given a task to solve in a graph of nodes. Plan a path starting at the Start Node that visits all Reward Nodes exactly once. Each move must follow a valid edge, and no node may be revisited.
+
+"6": |
+  You are given a task to be solved in a graph consisting of nodes connected by edges. 
+
+  Goal:
+  Find a path that starts at the Start Node and passes through every Reward Node exactly once.
+
+  Rules:
+  - Each step must follow a direct connection between nodes.
+  - Do not revisit any node.
+
+"7": |
+  You are assigned a task in a graph of interconnected nodes. Your goal is to create a continuous path starting at the Start Node that passes through all Reward Nodes exactly once. Moves must follow valid edges, and no node can appear more than once.
+
+"8": |
+  Consider a graph of nodes. Construct a path as follows: 
+    - Start at the Start Node. 
+    - Visit each Reward Node exactly once. 
+    - Move only along edges between connected nodes. 
+    - Do not revisit any node.
+
+"9": |
+  You have to find path in a graph. Begin at the Start Node and include all Reward Nodes exactly once. Move only along connected edges, and never revisit a node.

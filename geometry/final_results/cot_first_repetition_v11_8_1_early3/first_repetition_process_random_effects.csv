@@ -1,0 +1,15 @@
+model_id,random_effect,posterior_log_sd_mean,posterior_log_sd_sd,random_intercept_sd
+accuracy_first_exact::baseline_cc,graph_key,0.29176862418981064,0.07420989553653594,1.338793217435179
+accuracy_first_exact::baseline_cc,analysis_condition,-1.51276863517517,0.23586977911143986,0.22029920471814243
+accuracy_first_exact::add_any_cc,graph_key,0.18201864073203586,0.07425478889919095,1.1996365557750233
+accuracy_first_exact::add_any_cc,analysis_condition,-1.3902111230795677,0.23427762356071843,0.2490227246369306
+accuracy_first_exact::add_early_cc,graph_key,0.28553892373151657,0.07421246375893213,1.3304788615776288
+accuracy_first_exact::add_early_cc,analysis_condition,-1.5063244653550918,0.23578600573423844,0.22172343426440358
+accuracy_first_exact_spread::baseline_cc,graph_key,0.27346263388948294,0.0840523328905151,1.3145082402341914
+accuracy_first_exact_spread::baseline_cc,analysis_condition,-1.3962834818569674,0.23435574360246525,0.24751515120505177
+accuracy_first_exact_spread::add_spread_cc,graph_key,0.28995068610557945,0.08404256239403146,1.3363615852064026
+accuracy_first_exact_spread::add_spread_cc,analysis_condition,-1.3964920109695387,0.23435841126140758,0.24746354247137176
+accuracy_first_exact_spread::add_any_cc,graph_key,0.17124001757050442,0.08411299204904957,1.1867755618273894
+accuracy_first_exact_spread::add_any_cc,analysis_condition,-1.2980205948644192,0.23310134466764393,0.2730717781130653
+accuracy_first_exact_spread::spread_and_any_cc,graph_key,0.17902963100102318,0.08410847921833722,1.1960561839848338
+accuracy_first_exact_spread::spread_and_any_cc,analysis_condition,-1.2970185014132118,0.2330883340138355,0.27334555870758176

@@ -1,0 +1,333 @@
+{
+  "sizeX": 5,
+  "sizeY": 5,
+  "DEPTH_ID": 1,
+  "start": "James",
+  "totalPoints": 5,
+  "nodes": [
+    {
+      "ID": "Grayson",
+      "X": 0,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": "Ethan",
+      "X": 0,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": "Elizabeth",
+      "X": 0,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": "Daniel",
+      "X": 0,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": "Levi",
+      "X": 1,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": "Emily",
+      "X": 1,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": "Henry",
+      "X": 1,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": "Mia",
+      "X": 1,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": "Avery",
+      "X": 1,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": "Hazel",
+      "X": 2,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": "Grace",
+      "X": 2,
+      "Y": 1,
+      "reward": 1
+    },
+    {
+      "ID": "Harper",
+      "X": 2,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": "Riley",
+      "X": 2,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": "Madison",
+      "X": 2,
+      "Y": 4,
+      "reward": 1
+    },
+    {
+      "ID": "Elijah",
+      "X": 3,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": "Alexander",
+      "X": 3,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": "David",
+      "X": 3,
+      "Y": 2,
+      "reward": 1
+    },
+    {
+      "ID": "Michael",
+      "X": 3,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": "Isaac",
+      "X": 3,
+      "Y": 4,
+      "reward": 1
+    },
+    {
+      "ID": "Joseph",
+      "X": 4,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": "Gianna",
+      "X": 4,
+      "Y": 1,
+      "reward": 1
+    },
+    {
+      "ID": "Liam",
+      "X": 4,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": "James",
+      "X": 4,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": "Owen",
+      "X": 4,
+      "Y": 4,
+      "reward": 0
+    }
+  ],
+  "links": [
+    {
+      "SOURCE": "Grayson",
+      "TARGET": "Emily"
+    },
+    {
+      "SOURCE": "Grayson",
+      "TARGET": "Ethan"
+    },
+    {
+      "SOURCE": "Ethan",
+      "TARGET": "Elizabeth"
+    },
+    {
+      "SOURCE": "Elizabeth",
+      "TARGET": "Mia"
+    },
+    {
+      "SOURCE": "Elizabeth",
+      "TARGET": "Daniel"
+    },
+    {
+      "SOURCE": "Daniel",
+      "TARGET": "Avery"
+    },
+    {
+      "SOURCE": "Levi",
+      "TARGET": "Hazel"
+    },
+    {
+      "SOURCE": "Levi",
+      "TARGET": "Emily"
+    },
+    {
+      "SOURCE": "Emily",
+      "TARGET": "Grace"
+    },
+    {
+      "SOURCE": "Emily",
+      "TARGET": "Henry"
+    },
+    {
+      "SOURCE": "Henry",
+      "TARGET": "Harper"
+    },
+    {
+      "SOURCE": "Mia",
+      "TARGET": "Riley"
+    },
+    {
+      "SOURCE": "Mia",
+      "TARGET": "Avery"
+    },
+    {
+      "SOURCE": "Avery",
+      "TARGET": "Madison"
+    },
+    {
+      "SOURCE": "Hazel",
+      "TARGET": "Elijah"
+    },
+    {
+      "SOURCE": "Grace",
+      "TARGET": "Alexander"
+    },
+    {
+      "SOURCE": "Grace",
+      "TARGET": "Harper"
+    },
+    {
+      "SOURCE": "Harper",
+      "TARGET": "Riley"
+    },
+    {
+      "SOURCE": "Riley",
+      "TARGET": "Michael"
+    },
+    {
+      "SOURCE": "Riley",
+      "TARGET": "Madison"
+    },
+    {
+      "SOURCE": "Madison",
+      "TARGET": "Isaac"
+    },
+    {
+      "SOURCE": "Elijah",
+      "TARGET": "Joseph"
+    },
+    {
+      "SOURCE": "Elijah",
+      "TARGET": "Alexander"
+    },
+    {
+      "SOURCE": "Alexander",
+      "TARGET": "Gianna"
+    },
+    {
+      "SOURCE": "Alexander",
+      "TARGET": "David"
+    },
+    {
+      "SOURCE": "David",
+      "TARGET": "Liam"
+    },
+    {
+      "SOURCE": "David",
+      "TARGET": "Michael"
+    },
+    {
+      "SOURCE": "Michael",
+      "TARGET": "James"
+    },
+    {
+      "SOURCE": "Michael",
+      "TARGET": "Isaac"
+    },
+    {
+      "SOURCE": "Isaac",
+      "TARGET": "Owen"
+    },
+    {
+      "SOURCE": "Joseph",
+      "TARGET": "Gianna"
+    },
+    {
+      "SOURCE": "Liam",
+      "TARGET": "James"
+    },
+    {
+      "SOURCE": "James",
+      "TARGET": "Owen"
+    }
+  ],
+  "reward_node_ids": [
+    "Grace",
+    "Madison",
+    "David",
+    "Isaac",
+    "Gianna"
+  ],
+  "optimal_path": [
+    "James",
+    "Liam",
+    "David",
+    "Michael",
+    "Isaac",
+    "Madison",
+    "Riley",
+    "Harper",
+    "Grace",
+    "Alexander",
+    "Gianna"
+  ],
+  "optimal_node_mapping": {
+    "James": 0,
+    "Liam": 1,
+    "David": 2,
+    "Michael": 3,
+    "Isaac": 4,
+    "Madison": 5,
+    "Riley": 6,
+    "Harper": 7,
+    "Grace": 8,
+    "Alexander": 9,
+    "Gianna": 10,
+    "Grayson": 11,
+    "Ethan": 12,
+    "Elizabeth": 13,
+    "Daniel": 14,
+    "Levi": 15,
+    "Emily": 16,
+    "Henry": 17,
+    "Mia": 18,
+    "Avery": 19,
+    "Hazel": 20,
+    "Elijah": 21,
+    "Joseph": 22,
+    "Owen": 23
+  }
+}

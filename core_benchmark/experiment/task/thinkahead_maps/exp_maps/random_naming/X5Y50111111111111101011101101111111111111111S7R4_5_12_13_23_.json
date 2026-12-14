@@ -1,0 +1,347 @@
+{
+  "sizeX": 5,
+  "sizeY": 5,
+  "DEPTH_ID": 1,
+  "start": 24,
+  "totalPoints": 4,
+  "nodes": [
+    {
+      "ID": 4,
+      "X": 0,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 16,
+      "X": 0,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 15,
+      "X": 0,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 10,
+      "X": 0,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 21,
+      "X": 0,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 8,
+      "X": 1,
+      "Y": 0,
+      "reward": 1
+    },
+    {
+      "ID": 14,
+      "X": 1,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 24,
+      "X": 1,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 23,
+      "X": 1,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 11,
+      "X": 1,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 2,
+      "X": 2,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 9,
+      "X": 2,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 22,
+      "X": 2,
+      "Y": 2,
+      "reward": 1
+    },
+    {
+      "ID": 0,
+      "X": 2,
+      "Y": 3,
+      "reward": 1
+    },
+    {
+      "ID": 18,
+      "X": 2,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 17,
+      "X": 3,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 7,
+      "X": 3,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 6,
+      "X": 3,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 20,
+      "X": 3,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 5,
+      "X": 3,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 13,
+      "X": 4,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 19,
+      "X": 4,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 12,
+      "X": 4,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 3,
+      "X": 4,
+      "Y": 3,
+      "reward": 1
+    },
+    {
+      "ID": 1,
+      "X": 4,
+      "Y": 4,
+      "reward": 0
+    }
+  ],
+  "links": [
+    {
+      "SOURCE": 4,
+      "TARGET": 16
+    },
+    {
+      "SOURCE": 16,
+      "TARGET": 14
+    },
+    {
+      "SOURCE": 16,
+      "TARGET": 15
+    },
+    {
+      "SOURCE": 15,
+      "TARGET": 24
+    },
+    {
+      "SOURCE": 15,
+      "TARGET": 10
+    },
+    {
+      "SOURCE": 10,
+      "TARGET": 23
+    },
+    {
+      "SOURCE": 10,
+      "TARGET": 21
+    },
+    {
+      "SOURCE": 21,
+      "TARGET": 11
+    },
+    {
+      "SOURCE": 8,
+      "TARGET": 2
+    },
+    {
+      "SOURCE": 8,
+      "TARGET": 14
+    },
+    {
+      "SOURCE": 14,
+      "TARGET": 9
+    },
+    {
+      "SOURCE": 14,
+      "TARGET": 24
+    },
+    {
+      "SOURCE": 24,
+      "TARGET": 22
+    },
+    {
+      "SOURCE": 23,
+      "TARGET": 0
+    },
+    {
+      "SOURCE": 11,
+      "TARGET": 18
+    },
+    {
+      "SOURCE": 2,
+      "TARGET": 17
+    },
+    {
+      "SOURCE": 2,
+      "TARGET": 9
+    },
+    {
+      "SOURCE": 9,
+      "TARGET": 22
+    },
+    {
+      "SOURCE": 22,
+      "TARGET": 6
+    },
+    {
+      "SOURCE": 0,
+      "TARGET": 20
+    },
+    {
+      "SOURCE": 0,
+      "TARGET": 18
+    },
+    {
+      "SOURCE": 18,
+      "TARGET": 5
+    },
+    {
+      "SOURCE": 17,
+      "TARGET": 13
+    },
+    {
+      "SOURCE": 17,
+      "TARGET": 7
+    },
+    {
+      "SOURCE": 7,
+      "TARGET": 19
+    },
+    {
+      "SOURCE": 7,
+      "TARGET": 6
+    },
+    {
+      "SOURCE": 6,
+      "TARGET": 12
+    },
+    {
+      "SOURCE": 6,
+      "TARGET": 20
+    },
+    {
+      "SOURCE": 20,
+      "TARGET": 3
+    },
+    {
+      "SOURCE": 20,
+      "TARGET": 5
+    },
+    {
+      "SOURCE": 5,
+      "TARGET": 1
+    },
+    {
+      "SOURCE": 13,
+      "TARGET": 19
+    },
+    {
+      "SOURCE": 19,
+      "TARGET": 12
+    },
+    {
+      "SOURCE": 12,
+      "TARGET": 3
+    },
+    {
+      "SOURCE": 3,
+      "TARGET": 1
+    }
+  ],
+  "reward_node_ids": [
+    8,
+    22,
+    0,
+    3
+  ],
+  "optimal_path": [
+    24,
+    14,
+    8,
+    2,
+    9,
+    22,
+    6,
+    12,
+    3,
+    20,
+    0
+  ],
+  "optimal_node_mapping": {
+    "24": 0,
+    "14": 1,
+    "8": 2,
+    "2": 3,
+    "9": 4,
+    "22": 5,
+    "6": 6,
+    "12": 7,
+    "3": 8,
+    "20": 9,
+    "0": 10,
+    "4": 11,
+    "16": 12,
+    "15": 13,
+    "10": 14,
+    "21": 15,
+    "23": 16,
+    "11": 17,
+    "18": 18,
+    "17": 19,
+    "7": 20,
+    "5": 21,
+    "13": 22,
+    "19": 23,
+    "1": 24
+  }
+}

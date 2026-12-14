@@ -1,0 +1,335 @@
+{
+  "sizeX": 5,
+  "sizeY": 5,
+  "DEPTH_ID": 3,
+  "start": 8,
+  "totalPoints": 5,
+  "nodes": [
+    {
+      "ID": 14,
+      "X": 0,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 3,
+      "X": 0,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 21,
+      "X": 0,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 1,
+      "X": 0,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 10,
+      "X": 0,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 0,
+      "X": 1,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 12,
+      "X": 1,
+      "Y": 1,
+      "reward": 1
+    },
+    {
+      "ID": 22,
+      "X": 1,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 9,
+      "X": 1,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 18,
+      "X": 1,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 11,
+      "X": 2,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 23,
+      "X": 2,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 6,
+      "X": 2,
+      "Y": 2,
+      "reward": 1
+    },
+    {
+      "ID": 24,
+      "X": 2,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 16,
+      "X": 2,
+      "Y": 4,
+      "reward": 1
+    },
+    {
+      "ID": 20,
+      "X": 3,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 19,
+      "X": 3,
+      "Y": 1,
+      "reward": 1
+    },
+    {
+      "ID": 2,
+      "X": 3,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 17,
+      "X": 3,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 13,
+      "X": 3,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 8,
+      "X": 4,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 5,
+      "X": 4,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 4,
+      "X": 4,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 15,
+      "X": 4,
+      "Y": 3,
+      "reward": 1
+    },
+    {
+      "ID": 7,
+      "X": 4,
+      "Y": 4,
+      "reward": 0
+    }
+  ],
+  "links": [
+    {
+      "SOURCE": 14,
+      "TARGET": 0
+    },
+    {
+      "SOURCE": 3,
+      "TARGET": 21
+    },
+    {
+      "SOURCE": 21,
+      "TARGET": 22
+    },
+    {
+      "SOURCE": 21,
+      "TARGET": 1
+    },
+    {
+      "SOURCE": 1,
+      "TARGET": 9
+    },
+    {
+      "SOURCE": 1,
+      "TARGET": 10
+    },
+    {
+      "SOURCE": 0,
+      "TARGET": 11
+    },
+    {
+      "SOURCE": 0,
+      "TARGET": 12
+    },
+    {
+      "SOURCE": 12,
+      "TARGET": 22
+    },
+    {
+      "SOURCE": 22,
+      "TARGET": 6
+    },
+    {
+      "SOURCE": 22,
+      "TARGET": 9
+    },
+    {
+      "SOURCE": 9,
+      "TARGET": 24
+    },
+    {
+      "SOURCE": 9,
+      "TARGET": 18
+    },
+    {
+      "SOURCE": 18,
+      "TARGET": 16
+    },
+    {
+      "SOURCE": 11,
+      "TARGET": 20
+    },
+    {
+      "SOURCE": 11,
+      "TARGET": 23
+    },
+    {
+      "SOURCE": 23,
+      "TARGET": 19
+    },
+    {
+      "SOURCE": 23,
+      "TARGET": 6
+    },
+    {
+      "SOURCE": 6,
+      "TARGET": 2
+    },
+    {
+      "SOURCE": 6,
+      "TARGET": 24
+    },
+    {
+      "SOURCE": 24,
+      "TARGET": 16
+    },
+    {
+      "SOURCE": 16,
+      "TARGET": 13
+    },
+    {
+      "SOURCE": 20,
+      "TARGET": 8
+    },
+    {
+      "SOURCE": 20,
+      "TARGET": 19
+    },
+    {
+      "SOURCE": 2,
+      "TARGET": 4
+    },
+    {
+      "SOURCE": 17,
+      "TARGET": 13
+    },
+    {
+      "SOURCE": 13,
+      "TARGET": 7
+    },
+    {
+      "SOURCE": 8,
+      "TARGET": 5
+    },
+    {
+      "SOURCE": 5,
+      "TARGET": 4
+    },
+    {
+      "SOURCE": 4,
+      "TARGET": 15
+    },
+    {
+      "SOURCE": 15,
+      "TARGET": 7
+    }
+  ],
+  "reward_node_ids": [
+    12,
+    6,
+    16,
+    19,
+    15
+  ],
+  "optimal_path": [
+    8,
+    20,
+    19,
+    23,
+    11,
+    0,
+    12,
+    22,
+    6,
+    24,
+    16,
+    13,
+    7,
+    15
+  ],
+  "optimal_node_mapping": {
+    "8": 0,
+    "20": 1,
+    "19": 2,
+    "23": 3,
+    "11": 4,
+    "0": 5,
+    "12": 6,
+    "22": 7,
+    "6": 8,
+    "24": 9,
+    "16": 10,
+    "13": 11,
+    "7": 12,
+    "15": 13,
+    "14": 14,
+    "3": 15,
+    "21": 16,
+    "1": 17,
+    "10": 18,
+    "9": 19,
+    "18": 20,
+    "2": 21,
+    "17": 22,
+    "5": 23,
+    "4": 24
+  }
+}

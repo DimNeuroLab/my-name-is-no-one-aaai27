@@ -1,0 +1,88 @@
+{
+  "planned_calls": 1620,
+  "completed_api_responses": 1620,
+  "missing_calls": [],
+  "transport_errors": [],
+  "complete_graphs": 90,
+  "status": "final_complete_design",
+  "analysis_unit": "graph; average repetitions within graph before paired resampling",
+  "primary_estimand": "Names minus Numeric reward, averaged across shared neutral A and B",
+  "secondary_estimand": "Identifier-sorted label gap minus shared-neutral label gap",
+  "uncertainty": "Unadjusted percentile intervals; only the pooled-neutral reward gap is designated primary",
+  "scope": "Two sampled neutral orders and the supplied label inventories; no universal order decomposition",
+  "diagnostic_note": "Candidate extraction is exploratory, arrow-delimited and separate from final answers.",
+  "policies": {
+    "neutral_A": {
+      "n_graphs": 90,
+      "numeric_reward": 0.6904453262786597,
+      "names_reward": 0.6229805996472666,
+      "names_minus_numeric_pp": -6.746472663139313,
+      "gap_95pct_ci_pp": [
+        -12.9058090828924,
+        -0.6335317460317434
+      ],
+      "reward_shortfall_ratio_names_over_numeric": 1.2179412309313882,
+      "shortfall_ratio_95pct_ci": [
+        1.0182601300805147,
+        1.4648366054149196
+      ],
+      "undefined_ratio_bootstrap_draws": 0
+    },
+    "neutral_B": {
+      "n_graphs": 90,
+      "numeric_reward": 0.6736199294532629,
+      "names_reward": 0.6269664902998234,
+      "names_minus_numeric_pp": -4.665343915343945,
+      "gap_95pct_ci_pp": [
+        -9.466556437389732,
+        0.1759920634920599
+      ],
+      "reward_shortfall_ratio_names_over_numeric": 1.1429420585493708,
+      "shortfall_ratio_95pct_ci": [
+        0.9951560068640182,
+        1.3230312662245802
+      ],
+      "undefined_ratio_bootstrap_draws": 0
+    },
+    "identifier_sorted": {
+      "n_graphs": 90,
+      "numeric_reward": 0.7002160493827162,
+      "names_reward": 0.6333994708994709,
+      "names_minus_numeric_pp": -6.681657848324529,
+      "gap_95pct_ci_pp": [
+        -12.35950176366841,
+        -0.9026785714285717
+      ],
+      "reward_shortfall_ratio_names_over_numeric": 1.2228824403229845,
+      "shortfall_ratio_95pct_ci": [
+        1.027060662158151,
+        1.4653400035361797
+      ],
+      "undefined_ratio_bootstrap_draws": 0
+    },
+    "pooled_neutral": {
+      "n_graphs": 90,
+      "numeric_reward": 0.682032627865961,
+      "names_reward": 0.6249735449735448,
+      "names_minus_numeric_pp": -5.705908289241613,
+      "gap_95pct_ci_pp": [
+        -9.768419312169293,
+        -1.6571318342151926
+      ],
+      "reward_shortfall_ratio_names_over_numeric": 1.1794494903972816,
+      "shortfall_ratio_95pct_ci": [
+        1.0486766948258344,
+        1.3298300285388653
+      ],
+      "undefined_ratio_bootstrap_draws": 0
+    }
+  },
+  "policy_interaction": {
+    "definition": "sorted Names-Numeric gap minus pooled neutral Names-Numeric gap",
+    "estimate_pp": -0.9757495590828931,
+    "95pct_ci_pp": [
+      -7.031272045855378,
+      5.055412257495589
+    ]
+  }
+}

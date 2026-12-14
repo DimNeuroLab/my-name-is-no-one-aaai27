@@ -1,0 +1,22 @@
+{
+  "planned_calls": 1620,
+  "graphs": 90,
+  "design": "90 graphs x 2 labels x 3 orders x 3 repeats",
+  "model": "gpt-6-luna",
+  "effort": "none",
+  "temperature": 0.1,
+  "max_output_tokens": 5000,
+  "explicit_instruction": "Use the reasoning field to work through candidate routes before selecting solution_path. Show the candidate paths you consider, the legal next-move checks, and the rewards already collected or still missing. Mark hypothetical candidates separately from the final returned path. Do not shorten this field to a retrospective summary.",
+  "manifest_sha256": "d317c5faab9c8324d0b2d97b77f7eb2902ce19d91dc1fee553d502a831e6fa89",
+  "dispatch_seed": 2026110101,
+  "workers": 4,
+  "retries": 0,
+  "authorization": "User requested full 1620 Luna experiment and reiterated instantaneous-response experiment.",
+  "distinction": "Separate from Luna-low: effort none, temperature 0.1, explicit visible-candidate instruction. Visible text is generated sequentially; not hidden reasoning or executed environment actions.",
+  "inference": "Compare Names/Numeric within each protocol. Across low/none comparison changes effort, temperature and prompt and cannot isolate effort alone.",
+  "analysis": "Full outcomes, graph-paired label contrasts, finish reasons, tokens, visible route/state recurrence, error depth. Parser coverage and selected semantic review reported separately.",
+  "official_docs": [
+    "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "https://developers.openai.com/api/docs/guides/latest-model"
+  ]
+}

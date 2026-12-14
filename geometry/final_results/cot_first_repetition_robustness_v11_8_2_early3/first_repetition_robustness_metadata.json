@@ -1,0 +1,16 @@
+{
+  "module": "analysis.semantic_ambiguity.cot_first_repetition_robustness",
+  "first_repetition_dir": "<DATA_ROOT>/thinkahead_results/cot_first_repetition_v11_8_1_early3",
+  "multidimensional_file": "<DATA_ROOT>/thinkahead_results/confirmatory_multidimensional_v11_2_sorted_external/multidimensional_common_sample.csv",
+  "early_decisions": 3,
+  "bootstrap_repetitions": 5000,
+  "jobs": -1,
+  "bootstrap_design": "People and number item inventories are resampled independently within set. Pair weights are the product of side-specific item multiplicities. The primary scheme uses the first representation-bearing item; the early-exposure scheme averages multiplicities across all first-N exposed items.",
+  "matched_pair_model": "Conditional logistic equivalent on recurrence-discordant literal trace pairs: direction(people event) ~ intercept + people-minus-numbers task-spread difference.",
+  "guardrails": [
+    "The item bootstrap is an inventory-robustness analysis, not a causal mediation test.",
+    "The primary-item bootstrap is statistically cleaner; early-exposure weighting is a multi-membership sensitivity analysis.",
+    "Manual detector audit is required before interpreting exact sentence recurrence as planning-state recurrence.",
+    "A pooled positive spread coefficient without stable item-bootstrap and leave-item-out support remains exploratory."
+  ]
+}

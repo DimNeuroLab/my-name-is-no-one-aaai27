@@ -1,0 +1,23 @@
+condition,feature,family,distinct_values,spearman_vs_n_nodes,p
+Numeric (placebo),set_mean_cos,set,8,0.4316239316239316,0.008576371019874022
+Numeric (placebo),set_centroid_dispersion,set,8,0.766025641025641,5.193238990436738e-08
+Numeric (placebo),set_max_cos,set,2,0.8320502943378436,3.2035134642502946e-10
+Numeric (placebo),set_cos_sd,set,8,0.939903846153846,1.9543518222955217e-17
+Numeric (placebo),edge_mean_cos,role,36,0.15142185316551116,0.3780114197251614
+Numeric (placebo),edge_max_cos,role,25,0.5536321755283549,0.00046067205935532493
+Numeric (placebo),nonedge_mean_cos,role,36,0.21251499911800306,0.21336612813261763
+Numeric (placebo),edge_gap,role,36,0.08233153574713506,0.6331005839001691
+Numeric (placebo),reward_mean_cos,role,36,-0.2977307606397193,0.07780260880925442
+Numeric (placebo),reward_max_cos,role,30,0.4829632074657804,0.002849377875010105
+Numeric (placebo),reward_nonreward_cos,role,36,-0.10946947826251238,0.5250690051395
+Numeric (placebo),reward_clumping,role,36,-0.3398142367142899,0.04258912935890868
+Numeric (placebo),start_reward_cos,role,36,0.25748270096715486,0.1295023852892505
+Numeric (placebo),neighbourhood_mean_cos,role,36,-0.06030653892306071,0.7267983739395016
+Numeric (placebo),neighbourhood_max_cos,role,33,0.5024767020527982,0.001790262812428572
+Numeric (placebo),current_true_cos,role,36,0.16623628555313258,0.33255442920947054
+Numeric (placebo),current_default_cos,role,36,0.13922944420932712,0.4180261282978066
+Numeric (placebo),current_false_cos,role,35,-0.22577074627629387,0.18550718638188712
+Numeric (placebo),true_default_cos,role,7,0.017106899146103003,0.9211175375766288
+Numeric (placebo),true_false_cos,role,32,-0.23446925498645912,0.16868466649365343
+Numeric (placebo),current_neighbourhood_mean_cos,role,36,0.15260176370965797,0.37426269762125774
+Numeric (placebo),current_neighbour_max_cos,role,34,0.2015939981350455,0.238386708222157

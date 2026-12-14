@@ -1,0 +1,38 @@
+{
+  "module": "analysis.semantic_ambiguity.cot_recurrence_mechanism",
+  "model": "gpt-4.1-2025-04-14",
+  "strategy": "CoTStrategy",
+  "graph_namings": [
+    "names_naming",
+    "random_naming"
+  ],
+  "graph_order": "sorted_nodes_sorted_edges",
+  "aggregation": "early_mean",
+  "early_decisions": 3,
+  "join_spec": "set+graph_key",
+  "semantic_enabled": false,
+  "semantic_model": null,
+  "semantic_threshold": 0.92,
+  "repetition_config": {
+    "min_sentence_tokens": 5,
+    "min_ngram": 4,
+    "min_repeated_span": 8,
+    "severe_loop_min_span": 80,
+    "severe_loop_min_fraction": 0.08,
+    "severe_loop_min_sentence_block": 10,
+    "severe_loop_min_suffix_span": 40,
+    "min_sentence_gap": 2,
+    "semantic_threshold": 0.92,
+    "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "semantic_enabled": false
+  },
+  "traces_discovered": 1772,
+  "traces_matched_to_representation": 1315,
+  "intervention_status": "not_requested",
+  "interpretation_guardrails": [
+    "Task spread predicting recurrence is observational, not causal.",
+    "Suppression must be assessed within people as well as pooled before it is used to explain the names penalty.",
+    "Adding recurrence to the accuracy model is process accounting, not definitive causal mediation.",
+    "Semantic recurrence thresholds require sensitivity analysis."
+  ]
+}

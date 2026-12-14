@@ -1,0 +1,5 @@
+measure,measure_label,outcome,spearman_rho,p_value,n_graphs,min_matched_task_pairs_per_graph,max_matched_task_pairs_per_graph,holm_p_four_measures
+row_kendall_tau,row-order Kendall tau,matched_graph_mean_names_minus_numeric_reward,-0.009950392422132404,0.9258396373046688,90,7,10,1.0
+same_row_position_fraction,same row-position fraction,matched_graph_mean_names_minus_numeric_reward,0.0777892918671425,0.4661462759557994,90,7,10,1.0
+mean_normalized_row_displacement,mean normalized row displacement,matched_graph_mean_names_minus_numeric_reward,0.042440810874455996,0.6912348835779881,90,7,10,1.0
+same_neighbor_order_fraction,same neighbor-order fraction,matched_graph_mean_names_minus_numeric_reward,0.12508287986001793,0.24012558765737202,90,7,10,0.9605023506294881

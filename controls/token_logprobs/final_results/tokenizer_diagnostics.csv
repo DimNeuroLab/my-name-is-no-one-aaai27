@@ -1,0 +1,3 @@
+n_labels,proper_prefix_fraction,max_labels_sharing_a_prefix,prefix1_distinct,prefix1_ambiguous_fraction,prefix1_max_group,prefix2_distinct,prefix2_ambiguous_fraction,prefix2_max_group,prefix3_distinct,prefix3_ambiguous_fraction,prefix3_max_group,prefix4_distinct,prefix4_ambiguous_fraction,prefix4_max_group,condition,true_first_token_distinct
+48.0,0.0,1.0,15.0,0.9166666666666666,7.0,32.0,0.625,4.0,44.0,0.16666666666666666,2.0,47.0,0.041666666666666664,2.0,Names,48.0
+48.0,0.08333333333333333,11.0,10.0,0.875,11.0,48.0,0.0,1.0,48.0,0.0,1.0,48.0,0.0,1.0,Numeric,48.0

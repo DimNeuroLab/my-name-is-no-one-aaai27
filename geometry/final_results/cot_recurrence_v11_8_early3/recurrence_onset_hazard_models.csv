@@ -1,0 +1,2 @@
+status,n_rows,traces,events,formula
+unstable_separation,96166,1263,57,loop_onset_event ~ time_fraction + is_people + trace_z_task_context_spread + lag_repeated_transition

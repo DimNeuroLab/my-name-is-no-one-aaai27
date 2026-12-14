@@ -1,0 +1,5 @@
+naming,split,n_graphs,spearman_rho,spearman_p
+names_naming,first_five_vs_last_five,90,0.5630453250059597,7.621190880908955e-09
+random_naming,first_five_vs_last_five,90,0.7482586867076482,2.3299461003541194e-17
+names_naming,even_vs_odd,90,0.5924138841724668,7.71682829133611e-10
+random_naming,even_vs_odd,90,0.7458595047304859,3.3396290452032176e-17

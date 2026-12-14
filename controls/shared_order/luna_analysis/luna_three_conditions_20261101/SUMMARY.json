@@ -1,0 +1,271 @@
+{
+  "status": "FINAL_COMPLETE_ATTEMPTED_DESIGNS",
+  "neutral_label_gaps_and_interactions": {
+    "low": {
+      "kind": "label_gap",
+      "gap_or_gap_difference_bounds_pp": [
+        -0.6730599647266311,
+        -0.6730599647266311
+      ],
+      "point_estimate_pp": -0.6730599647266311,
+      "unadjusted95_envelope_pp": [
+        -3.0361552028218686,
+        1.6199294532627868
+      ]
+    },
+    "none_visible": {
+      "kind": "label_gap",
+      "gap_or_gap_difference_bounds_pp": [
+        -4.2447089947089935,
+        -1.652116402116403
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        -7.158730158730162,
+        1.1693121693121695
+      ]
+    },
+    "none_answer_only": {
+      "kind": "label_gap",
+      "gap_or_gap_difference_bounds_pp": [
+        2.3018077601410916,
+        2.3018077601410916
+      ],
+      "point_estimate_pp": 2.3018077601410916,
+      "unadjusted95_envelope_pp": [
+        -0.7568342151675498,
+        5.415123456790123
+      ]
+    },
+    "none_answer_only_gap_minus_none_visible_gap": {
+      "kind": "gap_interaction",
+      "gap_or_gap_difference_bounds_pp": [
+        3.953924162257498,
+        6.546516754850089
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        -0.34193121693121953,
+        10.856701940035276
+      ],
+      "three_exploratory_interactions_adjusted_envelope_pp": [
+        -1.3220899470899468,
+        11.794532627865959
+      ]
+    },
+    "none_answer_only_gap_minus_low_gap": {
+      "kind": "gap_interaction",
+      "gap_or_gap_difference_bounds_pp": [
+        2.9748677248677216,
+        2.9748677248677216
+      ],
+      "point_estimate_pp": 2.9748677248677216,
+      "unadjusted95_envelope_pp": [
+        -0.8099647266313948,
+        6.809744268077604
+      ],
+      "three_exploratory_interactions_adjusted_envelope_pp": [
+        -1.6710758377425041,
+        7.66358024691358
+      ]
+    },
+    "none_visible_gap_minus_low_gap": {
+      "kind": "gap_interaction",
+      "gap_or_gap_difference_bounds_pp": [
+        -3.5716490299823613,
+        -0.9790564373897709
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        -7.279982363315697,
+        2.7947530864197536
+      ],
+      "three_exploratory_interactions_adjusted_envelope_pp": [
+        -8.071428571428571,
+        3.6146384479717804
+      ]
+    }
+  },
+  "paired_reward_level_differences": {
+    "none_visible_reward_minus_none_answer_only_reward_names": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        11.883377425044092,
+        14.105599647266311
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        8.28284832451499,
+        17.671075837742503
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        6.980820105820104,
+        19.073192239858905
+      ]
+    },
+    "none_visible_reward_minus_none_answer_only_reward_numeric": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        18.059523809523803,
+        18.429894179894173
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        14.6902557319224,
+        21.794753086419753
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        13.145282186948853,
+        23.086419753086417
+      ]
+    },
+    "none_visible_reward_minus_none_answer_only_reward_balanced_labels": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        14.971450617283947,
+        16.267746913580247
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        12.23059964726631,
+        18.943672839506174
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        11.184854497354497,
+        20.140101410934747
+      ]
+    },
+    "low_reward_minus_none_answer_only_reward_names": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        29.833553791887127,
+        29.833553791887134
+      ],
+      "point_estimate_pp": 29.833553791887127,
+      "unadjusted95_envelope_pp": [
+        26.141093474426814,
+        33.42813051146384
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        24.617724867724878,
+        34.89748677248677
+      ]
+    },
+    "low_reward_minus_none_answer_only_reward_numeric": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        32.80842151675485,
+        32.80842151675485
+      ],
+      "point_estimate_pp": 32.80842151675485,
+      "unadjusted95_envelope_pp": [
+        29.137786596119923,
+        36.49625220458554
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        27.703262786596124,
+        37.89814814814813
+      ]
+    },
+    "low_reward_minus_none_answer_only_reward_balanced_labels": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        31.320987654320984,
+        31.32098765432099
+      ],
+      "point_estimate_pp": 31.320987654320984,
+      "unadjusted95_envelope_pp": [
+        28.19025573192239,
+        34.45436507936508
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        26.97387566137566,
+        35.740079365079374
+      ]
+    },
+    "low_reward_minus_none_visible_reward_names": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        15.727954144620817,
+        17.95017636684304
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        12.601631393298057,
+        21.01565255731922
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        11.180776014109348,
+        22.252425044091705
+      ]
+    },
+    "low_reward_minus_none_visible_reward_numeric": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        14.378527336860667,
+        14.748897707231036
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        11.650132275132274,
+        17.72574955908289
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        10.611552028218695,
+        18.877645502645503
+      ]
+    },
+    "low_reward_minus_none_visible_reward_balanced_labels": {
+      "kind": "reward_level_difference",
+      "gap_or_gap_difference_bounds_pp": [
+        15.053240740740739,
+        16.349537037037035
+      ],
+      "point_estimate_pp": null,
+      "unadjusted95_envelope_pp": [
+        12.75088183421517,
+        18.70458553791887
+      ],
+      "nine_exploratory_reward_contrasts_adjusted_envelope_pp": [
+        11.83906525573192,
+        19.71119929453263
+      ]
+    }
+  },
+  "neutral_reward_level_bounds_percent": {
+    "low": {
+      "names": [
+        89.12059082892415,
+        89.12059082892415
+      ],
+      "numeric": [
+        89.79365079365081,
+        89.79365079365081
+      ]
+    },
+    "none_visible": {
+      "names": [
+        71.1704144620811,
+        73.39263668430333
+      ],
+      "numeric": [
+        75.04475308641977,
+        75.41512345679013
+      ]
+    },
+    "none_answer_only": {
+      "names": [
+        59.287037037037045,
+        59.287037037037045
+      ],
+      "numeric": [
+        56.98522927689596,
+        56.98522927689596
+      ]
+    }
+  },
+  "analysis": "Pairedwholegraphbootstrap10000draws,seed202611010280;all90graphsretained;missingrewardsbounded0to1,notzeroimputed.",
+  "multiplicity": "Threeexploratorylabel-gapinteractionsandninesecondaryrewardcontrastsareseparateapproximateBonferronipercentilefamilies. Notpreregisteredorexactfinite-sampleinference;canonicalanswer-onlylabelgapisreportedbyitsstandaloneanalysis.",
+  "scope": "None-answer-onlyvsnone-visiblehavesameeffortnone/.1temperature/5000capandphysicaltask/orderdesign,butoutputinstructionsandhistoricalbatchtimediffer. LOWalsochangesprivatereasoning,temperatureconfigurationandbudgetallocation. Noarchitecture/effortalone,mediationoruniversalmodelclaim.",
+  "new_API_calls": 0
+}

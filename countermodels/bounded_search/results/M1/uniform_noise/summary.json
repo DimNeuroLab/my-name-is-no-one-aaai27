@@ -1,0 +1,12 @@
+{
+  "family": "uniform_noise",
+  "iterations": 2000,
+  "n_recorded": 888,
+  "n_usable": 888,
+  "no_path": 0.0,
+  "objective": 18.135428235989828,
+  "reward_all": 0.6650911464313641,
+  "reward_completed": 0.6650911464313641,
+  "seed": 42,
+  "success": 0.25
+}

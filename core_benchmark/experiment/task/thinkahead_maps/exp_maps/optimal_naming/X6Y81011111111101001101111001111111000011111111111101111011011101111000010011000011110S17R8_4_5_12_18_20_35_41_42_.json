@@ -1,0 +1,574 @@
+{
+  "sizeX": 6,
+  "sizeY": 8,
+  "DEPTH_ID": 3,
+  "start": 0,
+  "totalPoints": 8,
+  "nodes": [
+    {
+      "ID": 17,
+      "X": 0,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 18,
+      "X": 0,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 19,
+      "X": 0,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 2,
+      "X": 0,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 3,
+      "X": 0,
+      "Y": 4,
+      "reward": 1
+    },
+    {
+      "ID": 4,
+      "X": 0,
+      "Y": 5,
+      "reward": 1
+    },
+    {
+      "ID": 20,
+      "X": 0,
+      "Y": 6,
+      "reward": 0
+    },
+    {
+      "ID": 21,
+      "X": 1,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 22,
+      "X": 1,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 23,
+      "X": 1,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 1,
+      "X": 1,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 24,
+      "X": 1,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 5,
+      "X": 1,
+      "Y": 5,
+      "reward": 1
+    },
+    {
+      "ID": 6,
+      "X": 1,
+      "Y": 6,
+      "reward": 0
+    },
+    {
+      "ID": 25,
+      "X": 1,
+      "Y": 7,
+      "reward": 0
+    },
+    {
+      "ID": 26,
+      "X": 2,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 27,
+      "X": 2,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 0,
+      "X": 2,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 9,
+      "X": 2,
+      "Y": 4,
+      "reward": 1
+    },
+    {
+      "ID": 8,
+      "X": 2,
+      "Y": 5,
+      "reward": 0
+    },
+    {
+      "ID": 7,
+      "X": 2,
+      "Y": 6,
+      "reward": 1
+    },
+    {
+      "ID": 28,
+      "X": 2,
+      "Y": 7,
+      "reward": 0
+    },
+    {
+      "ID": 29,
+      "X": 3,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 30,
+      "X": 3,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 31,
+      "X": 3,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 32,
+      "X": 3,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 10,
+      "X": 3,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 33,
+      "X": 3,
+      "Y": 5,
+      "reward": 0
+    },
+    {
+      "ID": 34,
+      "X": 3,
+      "Y": 6,
+      "reward": 0
+    },
+    {
+      "ID": 35,
+      "X": 3,
+      "Y": 7,
+      "reward": 0
+    },
+    {
+      "ID": 36,
+      "X": 4,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 37,
+      "X": 4,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 38,
+      "X": 4,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 39,
+      "X": 4,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 11,
+      "X": 4,
+      "Y": 4,
+      "reward": 0
+    },
+    {
+      "ID": 16,
+      "X": 4,
+      "Y": 5,
+      "reward": 1
+    },
+    {
+      "ID": 15,
+      "X": 4,
+      "Y": 6,
+      "reward": 0
+    },
+    {
+      "ID": 40,
+      "X": 5,
+      "Y": 0,
+      "reward": 0
+    },
+    {
+      "ID": 41,
+      "X": 5,
+      "Y": 1,
+      "reward": 0
+    },
+    {
+      "ID": 42,
+      "X": 5,
+      "Y": 2,
+      "reward": 0
+    },
+    {
+      "ID": 43,
+      "X": 5,
+      "Y": 3,
+      "reward": 0
+    },
+    {
+      "ID": 12,
+      "X": 5,
+      "Y": 4,
+      "reward": 1
+    },
+    {
+      "ID": 13,
+      "X": 5,
+      "Y": 5,
+      "reward": 1
+    },
+    {
+      "ID": 14,
+      "X": 5,
+      "Y": 6,
+      "reward": 0
+    }
+  ],
+  "links": [
+    {
+      "SOURCE": 17,
+      "TARGET": 21
+    },
+    {
+      "SOURCE": 18,
+      "TARGET": 22
+    },
+    {
+      "SOURCE": 18,
+      "TARGET": 19
+    },
+    {
+      "SOURCE": 19,
+      "TARGET": 23
+    },
+    {
+      "SOURCE": 19,
+      "TARGET": 2
+    },
+    {
+      "SOURCE": 2,
+      "TARGET": 1
+    },
+    {
+      "SOURCE": 2,
+      "TARGET": 3
+    },
+    {
+      "SOURCE": 3,
+      "TARGET": 24
+    },
+    {
+      "SOURCE": 3,
+      "TARGET": 4
+    },
+    {
+      "SOURCE": 4,
+      "TARGET": 5
+    },
+    {
+      "SOURCE": 20,
+      "TARGET": 6
+    },
+    {
+      "SOURCE": 21,
+      "TARGET": 26
+    },
+    {
+      "SOURCE": 21,
+      "TARGET": 22
+    },
+    {
+      "SOURCE": 22,
+      "TARGET": 23
+    },
+    {
+      "SOURCE": 23,
+      "TARGET": 27
+    },
+    {
+      "SOURCE": 23,
+      "TARGET": 1
+    },
+    {
+      "SOURCE": 1,
+      "TARGET": 0
+    },
+    {
+      "SOURCE": 24,
+      "TARGET": 5
+    },
+    {
+      "SOURCE": 5,
+      "TARGET": 8
+    },
+    {
+      "SOURCE": 5,
+      "TARGET": 6
+    },
+    {
+      "SOURCE": 6,
+      "TARGET": 7
+    },
+    {
+      "SOURCE": 6,
+      "TARGET": 25
+    },
+    {
+      "SOURCE": 25,
+      "TARGET": 28
+    },
+    {
+      "SOURCE": 26,
+      "TARGET": 29
+    },
+    {
+      "SOURCE": 27,
+      "TARGET": 0
+    },
+    {
+      "SOURCE": 0,
+      "TARGET": 32
+    },
+    {
+      "SOURCE": 0,
+      "TARGET": 9
+    },
+    {
+      "SOURCE": 9,
+      "TARGET": 10
+    },
+    {
+      "SOURCE": 9,
+      "TARGET": 8
+    },
+    {
+      "SOURCE": 8,
+      "TARGET": 33
+    },
+    {
+      "SOURCE": 8,
+      "TARGET": 7
+    },
+    {
+      "SOURCE": 7,
+      "TARGET": 34
+    },
+    {
+      "SOURCE": 7,
+      "TARGET": 28
+    },
+    {
+      "SOURCE": 28,
+      "TARGET": 35
+    },
+    {
+      "SOURCE": 29,
+      "TARGET": 36
+    },
+    {
+      "SOURCE": 29,
+      "TARGET": 30
+    },
+    {
+      "SOURCE": 30,
+      "TARGET": 31
+    },
+    {
+      "SOURCE": 31,
+      "TARGET": 38
+    },
+    {
+      "SOURCE": 31,
+      "TARGET": 32
+    },
+    {
+      "SOURCE": 32,
+      "TARGET": 39
+    },
+    {
+      "SOURCE": 10,
+      "TARGET": 11
+    },
+    {
+      "SOURCE": 10,
+      "TARGET": 33
+    },
+    {
+      "SOURCE": 33,
+      "TARGET": 34
+    },
+    {
+      "SOURCE": 34,
+      "TARGET": 15
+    },
+    {
+      "SOURCE": 34,
+      "TARGET": 35
+    },
+    {
+      "SOURCE": 36,
+      "TARGET": 40
+    },
+    {
+      "SOURCE": 36,
+      "TARGET": 37
+    },
+    {
+      "SOURCE": 37,
+      "TARGET": 41
+    },
+    {
+      "SOURCE": 37,
+      "TARGET": 38
+    },
+    {
+      "SOURCE": 11,
+      "TARGET": 12
+    },
+    {
+      "SOURCE": 16,
+      "TARGET": 15
+    },
+    {
+      "SOURCE": 15,
+      "TARGET": 14
+    },
+    {
+      "SOURCE": 42,
+      "TARGET": 43
+    },
+    {
+      "SOURCE": 43,
+      "TARGET": 12
+    },
+    {
+      "SOURCE": 12,
+      "TARGET": 13
+    },
+    {
+      "SOURCE": 13,
+      "TARGET": 14
+    }
+  ],
+  "reward_node_ids": [
+    3,
+    4,
+    5,
+    9,
+    7,
+    16,
+    12,
+    13
+  ],
+  "optimal_path": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "optimal_node_mapping": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "11": 11,
+    "12": 12,
+    "13": 13,
+    "14": 14,
+    "15": 15,
+    "16": 16,
+    "17": 17,
+    "18": 18,
+    "19": 19,
+    "20": 20,
+    "21": 21,
+    "22": 22,
+    "23": 23,
+    "24": 24,
+    "25": 25,
+    "26": 26,
+    "27": 27,
+    "28": 28,
+    "29": 29,
+    "30": 30,
+    "31": 31,
+    "32": 32,
+    "33": 33,
+    "34": 34,
+    "35": 35,
+    "36": 36,
+    "37": 37,
+    "38": 38,
+    "39": 39,
+    "40": 40,
+    "41": 41,
+    "42": 42,
+    "43": 43
+  }
+}

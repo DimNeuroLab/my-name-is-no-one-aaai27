@@ -1,0 +1,5 @@
+OFFLINE VALIDATION ONLY. No live API requests made.
+Ten unittest cases passed, including historical prompt replay, full simulated 1,620-call analysis, missingness, scoring, streaming interruption, no duplicate collection and bounded scheduling.
+Six unique historical task-1 system/user requests from submitted logs are reproduced exactly under identifier sorting.
+Model snapshot gpt-4.1-2025-04-14, temperature 0.1, 5,000-token cap, 600-second timeout.
+OPENAI_API_KEY is not available in the assistant execution environment. Account access and snapshot availability remain untested.

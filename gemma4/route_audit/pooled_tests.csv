@@ -1,0 +1,7 @@
+unit,contrast,mean_x,mean_y,delta,lower,higher,n,p
+"jobs (condition x prompt, n=26)",names_numbers_order vs numbers,71.31817256817257,77.8537851037851,-6.535612535612535,22,4,26,3.185868263244629e-05
+"jobs (condition x prompt, n=26)",names_alphabetical vs numbers,69.75885626026076,77.8537851037851,-8.09492884352435,23,3,26,2.086162567138672e-06
+"jobs (condition x prompt, n=26)",names_numbers_order vs names_alphabetical,71.31817256817257,69.75885626026076,1.5593163079118133,11,15,26,0.07092106342315674
+"conditions (prompts averaged, n=13)",names_numbers_order vs numbers,71.31817256817257,77.8537851037851,-6.5356125356125325,11,2,13,0.00244140625
+"conditions (prompts averaged, n=13)",names_alphabetical vs numbers,69.75905575905576,77.8537851037851,-8.094729344729345,12,1,13,0.00048828125
+"conditions (prompts averaged, n=13)",names_numbers_order vs names_alphabetical,71.31817256817257,69.75905575905576,1.5591168091168124,4,9,13,0.146484375

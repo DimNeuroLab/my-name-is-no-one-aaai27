@@ -1,0 +1,3 @@
+outcome,status,n_rows,formula,offset
+exact_repeated_sentence_count,ok,1315,exact_repeated_sentence_count ~ is_people + trace_z_task_context_spread + z_total_rewards + z_grid_nodes,log(reasoning_tokens)
+repeated_transition_occurrences,ok,1315,repeated_transition_occurrences ~ is_people + trace_z_task_context_spread + z_total_rewards + z_grid_nodes,log(reasoning_tokens)

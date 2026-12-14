@@ -1,0 +1,13 @@
+naming,naming_label,order,order_label,recorded_calls,reward_mean,complete_success
+random_naming,Numeric,sorted_nodes_sorted_edges,identifier-sorted rows / identifier-sorted neighbors,89,0.7958400214018192,0.4157303370786517
+random_naming,Numeric,sorted_nodes_optimal_ordered_edges,identifier-sorted rows / solution-aligned neighbors,90,0.8240079365079365,0.5
+random_naming,Numeric,optimal_ordered_nodes_sorted_edges,solution-aligned rows / identifier-sorted neighbors,90,0.9119708994708995,0.7222222222222222
+random_naming,Numeric,optimal_ordered_nodes_optimal_ordered_edges,solution-aligned rows / solution-aligned neighbors,90,0.9498677248677249,0.7777777777777778
+names_naming,Names,sorted_nodes_sorted_edges,identifier-sorted rows / identifier-sorted neighbors,88,0.7015827922077922,0.29545454545454547
+names_naming,Names,sorted_nodes_optimal_ordered_edges,identifier-sorted rows / solution-aligned neighbors,89,0.7624799357945424,0.3146067415730337
+names_naming,Names,optimal_ordered_nodes_sorted_edges,solution-aligned rows / identifier-sorted neighbors,90,0.8769973544973545,0.6444444444444445
+names_naming,Names,optimal_ordered_nodes_optimal_ordered_edges,solution-aligned rows / solution-aligned neighbors,90,0.9372089947089949,0.7888888888888889
+optimal_naming,Solution-aligned identifiers,sorted_nodes_sorted_edges,identifier-sorted rows / identifier-sorted neighbors,90,0.9388095238095239,0.7777777777777778
+optimal_naming,Solution-aligned identifiers,sorted_nodes_optimal_ordered_edges,identifier-sorted rows / solution-aligned neighbors,90,0.9053968253968253,0.6333333333333333
+optimal_naming,Solution-aligned identifiers,optimal_ordered_nodes_sorted_edges,solution-aligned rows / identifier-sorted neighbors,90,0.968941798941799,0.8777777777777778
+optimal_naming,Solution-aligned identifiers,optimal_ordered_nodes_optimal_ordered_edges,solution-aligned rows / solution-aligned neighbors,90,0.9863756613756614,0.9222222222222223

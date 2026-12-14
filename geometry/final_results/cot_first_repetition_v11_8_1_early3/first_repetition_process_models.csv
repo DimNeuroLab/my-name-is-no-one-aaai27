@@ -1,0 +1,8 @@
+model_id,subset,outcome,formula,n_rows,event_rate,status,optim_message,n_graphs,n_conditions
+accuracy_first_exact::baseline_cc,pooled,trace_correct,trace_correct ~ is_people + z_total_rewards + z_grid_nodes,1672,0.3157894736842105,ok,Optimization terminated successfully.,90,10
+accuracy_first_exact::add_any_cc,pooled,trace_correct,trace_correct ~ is_people + first_exact_repetition_any + z_total_rewards + z_grid_nodes,1672,0.3157894736842105,ok,Optimization terminated successfully.,90,10
+accuracy_first_exact::add_early_cc,pooled,trace_correct,trace_correct ~ is_people + first_exact_repetition_early_or_none + z_total_rewards + z_grid_nodes,1672,0.3157894736842105,ok,Optimization terminated successfully.,90,10
+accuracy_first_exact_spread::baseline_cc,pooled,trace_correct,trace_correct ~ is_people + z_total_rewards + z_grid_nodes,1263,0.3721298495645289,ok,Optimization terminated successfully.,70,10
+accuracy_first_exact_spread::add_spread_cc,pooled,trace_correct,trace_correct ~ is_people + trace_z_task_context_spread + z_total_rewards + z_grid_nodes,1263,0.3721298495645289,ok,Optimization terminated successfully.,70,10
+accuracy_first_exact_spread::add_any_cc,pooled,trace_correct,trace_correct ~ is_people + first_exact_repetition_any + z_total_rewards + z_grid_nodes,1263,0.3721298495645289,ok,Optimization terminated successfully.,70,10
+accuracy_first_exact_spread::spread_and_any_cc,pooled,trace_correct,trace_correct ~ is_people + trace_z_task_context_spread + first_exact_repetition_any + z_total_rewards + z_grid_nodes,1263,0.3721298495645289,ok,Optimization terminated successfully.,70,10

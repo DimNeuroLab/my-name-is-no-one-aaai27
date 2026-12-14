@@ -1,0 +1,14 @@
+{
+  "reward_mean": 64.43518518518518,
+  "reward_completed_mean": 69.8694779116466,
+  "success_rate": 0.26,
+  "no_path_rate": 0.07777777777777778,
+  "invalid_path_rate": 0.04666666666666667,
+  "rho": 0.31258878831434767,
+  "mean_expansions": 221.65222222222224,
+  "loss": 0.5132087049352122,
+  "params": "{\"expansion_cap\": 300, \"frontier_cap\": 10000, \"heuristic_noise\": 0.0, \"p_binding_swap\": 0.005, \"p_edge_drop\": 0.0, \"p_false_edge\": 0.0, \"p_retrieval_omit\": 0.07, \"stop_probability\": 0.0005, \"visited_cap\": 40}",
+  "config_id": 49,
+  "screen_loss": 1.1363375464928467,
+  "rank": 1
+}

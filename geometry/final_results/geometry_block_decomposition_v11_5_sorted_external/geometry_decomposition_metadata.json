@@ -1,0 +1,46 @@
+{
+  "analysis_type": "geometry block decomposition and semantic-set heterogeneity follow-up",
+  "source_multidimensional_dir": "<DATA_ROOT>/thinkahead_results/confirmatory_multidimensional_v11_2_sorted_external",
+  "geometry_blocks": {
+    "energy": [
+      "z_energy_distance"
+    ],
+    "knn": [
+      "z_knn_mixing"
+    ],
+    "relative_shift": [
+      "z_relative_shift"
+    ],
+    "shift_spread": [
+      "z_generic_spread",
+      "z_centroid_shift",
+      "z_shift_x_generic_spread"
+    ]
+  },
+  "decomposition_models": 48,
+  "interaction_panels": {
+    "task_spread_only": [],
+    "energy": [
+      "z_energy_distance"
+    ],
+    "knn": [
+      "z_knn_mixing"
+    ],
+    "energy_knn": [
+      "z_energy_distance",
+      "z_knn_mixing"
+    ]
+  },
+  "shapley_value": "task-spread coefficient; contributions sum to full-geometry beta minus primary beta",
+  "item_validation": {
+    "people": "leave-one-name-out",
+    "numbers": "deterministic 7-fold grouped-by-item",
+    "residualisation": "geometry-to-task-spread regression fitted on training items only"
+  },
+  "important_limitations": [
+    "All geometry analyses are observational.",
+    "The paired names penalty remains the experimental result.",
+    "Combined-slope SDs in set-interaction tables ignore fixed-effect covariance because it is unavailable from the variational-Bayes result.",
+    "Item-held-out prediction uses fixed-effect logistic models because random intercepts cannot be estimated for unseen items."
+  ]
+}

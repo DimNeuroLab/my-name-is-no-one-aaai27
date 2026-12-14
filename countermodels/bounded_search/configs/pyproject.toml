@@ -1,0 +1,31 @@
+[tool.poetry]
+name = "thinkahead-llms"
+version = "0.1.0"
+description = ""
+authors = ["ThinkAhead"]
+readme = "README.md"
+package-mode = false
+
+# Jupyter kernel setup (manual, run once after install):
+# poetry run python -m ipykernel install --user --name thinkahead-llms \
+#   --display-name "Python (thinkahead-llms)"
+# Note: The kernel spec is separate from dependencies; re-run only if you change env path/name.
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+networkx = "^3.4.2"
+matplotlib = "^3.10.0"
+openai = "^1.61.1"
+scipy = "^1.15.3"
+seaborn = "^0.13.2"
+statsmodels = "^0.14.4"
+dspy-ai = "^3.0.3"
+pandas = "^2.2.0"
+tqdm = "^4.66.0"
+jupyter = "^1.1.0"
+ipykernel = "^6.29.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

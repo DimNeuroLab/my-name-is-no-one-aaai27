@@ -1,0 +1,10 @@
+{
+  "configurations": 3,
+  "graphs": 90,
+  "label_gaps_and_interactions_checked": 6,
+  "secondary_reward_differences_checked": 9,
+  "all_signed_call_weight_bounds_and_joint_bootstrap_intervals_reproduced": true,
+  "missing_rewards_remain_unknown": true,
+  "new_API_calls": 0,
+  "scope": "Arithmetic validation,not eliminationofhistoricalbatch,prompt,temperatureorbudgetconfounds. Approximateexploratorymultiplicityenvelopes,notnewprimarytests."
+}

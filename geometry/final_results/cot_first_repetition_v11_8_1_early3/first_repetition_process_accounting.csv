@@ -1,0 +1,8 @@
+sample,model_id,people_beta,baseline_people_beta,change_from_baseline,absolute_magnitude_reduction,proportional_magnitude_reduction,interpretation
+all_valid_traces,accuracy_first_exact::baseline_cc,-0.6660776110610207,-0.6660776110610207,0.0,0.0,0.0,post-treatment process accounting; not causal mediation
+all_valid_traces,accuracy_first_exact::add_any_cc,-0.3799499987114049,-0.6660776110610207,0.2861276123496158,0.2861276123496158,0.42957098031539015,post-treatment process accounting; not causal mediation
+all_valid_traces,accuracy_first_exact::add_early_cc,-0.6399796999565365,-0.6660776110610207,0.026097911104484228,0.026097911104484228,0.03918148676835401,post-treatment process accounting; not causal mediation
+spread_complete_cases,accuracy_first_exact_spread::baseline_cc,-0.6666251842960134,-0.6666251842960134,0.0,0.0,0.0,post-treatment process accounting; not causal mediation
+spread_complete_cases,accuracy_first_exact_spread::add_spread_cc,-0.7259800930200337,-0.6666251842960134,-0.05935490872402038,-0.05935490872402038,-0.08903790334099346,post-treatment process accounting; not causal mediation
+spread_complete_cases,accuracy_first_exact_spread::add_any_cc,-0.36298271876093297,-0.6666251842960134,0.3036424655350804,0.3036424655350804,0.45549204063710963,post-treatment process accounting; not causal mediation
+spread_complete_cases,accuracy_first_exact_spread::spread_and_any_cc,-0.38485870824761836,-0.6666251842960134,0.281766476048395,0.281766476048395,0.4226760144772407,post-treatment process accounting; not causal mediation

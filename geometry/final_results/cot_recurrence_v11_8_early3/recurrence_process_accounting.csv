@@ -1,0 +1,4 @@
+model_id,people_beta,credible_95_low,credible_95_high,change_from_people_only,absolute_magnitude_reduction,loop_beta_in_add_loop_model,interpretation
+accuracy::people_only,-0.8257427249854693,-1.0073394110503102,-0.6441460389206284,0.0,0.0,-1.4165280798393882,post-treatment process accounting; not causal mediation
+accuracy::add_loop,-0.6650459076287579,-0.8524343504100294,-0.47765746484748645,0.16069681735671137,0.16069681735671137,-1.4165280798393882,post-treatment process accounting; not causal mediation
+accuracy::spread_and_loop,-0.7296468163664827,-0.9361918345835946,-0.5231017981493707,0.09609590861898665,0.09609590861898665,-1.4165280798393882,post-treatment process accounting; not causal mediation

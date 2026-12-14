@@ -1,0 +1,12 @@
+{
+  "iterations_per_family": 2000,
+  "model": "M1 outcome-mixture constructive countermodel",
+  "model_snapshot": "gpt-4.1-2025-04-14",
+  "names_rows": 898,
+  "numeric_rows": 888,
+  "scope": "The model is defined over four aggregate outcomes and does not model mistake depth or graph-difficulty correlations.",
+  "seed": 42,
+  "serialization": "sorted_nodes_sorted_edges",
+  "strategy": "CoTStrategy",
+  "supported_claim": "Generic outcome-level disturbances can approximately reproduce the broad aggregate Numeric-to-Names dissociation without performing graph search."
+}

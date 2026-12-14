@@ -1,0 +1,11 @@
+domain,source,set,contexts,items,trials
+counterfactual_experiment,counterfactual_reasoning,colors,120,12,63
+counterfactual_experiment,counterfactual_reasoning,numbers,480,48,87
+counterfactual_experiment,counterfactual_reasoning,objects,150,15,74
+counterfactual_experiment,counterfactual_reasoning,people,170,17,69
+counterfactual_experiment,counterfactual_reasoning,places,220,22,75
+generic,generic_corpus,colors,120,12,0
+generic,generic_corpus,numbers,480,48,0
+generic,generic_corpus,objects,150,15,0
+generic,generic_corpus,people,170,17,0
+generic,generic_corpus,places,220,22,0

@@ -1,0 +1,28 @@
+{
+  "planned_calls": 1620,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "output_token_cap": 5000,
+  "temperature": null,
+  "temperature_note": "Omitted: official GPT-6 guidance disallows temperature when effort is not none.",
+  "budget_note": "Responses output cap includes internal reasoning and visible output; not identical visible-token budget to GPT-4.1.",
+  "snapshot_note": "Only the gpt-6-luna alias is documented; record every returned response.model, no invented dated snapshot.",
+  "design": "90 graphs × 3 orders × 2 labels × 3 independent generations; original wording1; no decoding seed.",
+  "primary": "Graph-paired Names minus Numeric reward pooled over shared neutral A/B.",
+  "secondary": "Identifier-sorted gap minus pooled-neutral gap; truncation, unusable outputs, written recurrence, mistake depth and readout diagnostics are secondary/exploratory.",
+  "scoring": "Original frozen final-field parser and valid-prefix reward; do not salvage reasoning routes for native primary reward.",
+  "data_sent": "Only frozen graph-planning system/user prompts; no reviews, emails, chat history, private keys, or existing model responses.",
+  "all_1620_messages_match_completed_gpt_run": true,
+  "manifest_sha256": "5920f4833fed59d00decd88c2074f0724d1923901bd2ed7c4c8f646c108aac41",
+  "source_manifest_sha256": "bc61626c2838742cc66e6043d80be6085097551abb8919878671a1c6e3362995",
+  "input_message_bytes": 5898708,
+  "authentication": "OPENAI_API_KEY environment only; no custom base URL.",
+  "authorization": "User explicitly requested Luna low and selected the full1620-call experiment on2026-10-31.",
+  "docs": [
+    "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6-luna",
+    "https://developers.openai.com/api/docs/guides/reasoning"
+  ],
+  "transport": "Standard HTTPS Responses calls; no tools, model substitution, or retries of ambiguous generations."
+}

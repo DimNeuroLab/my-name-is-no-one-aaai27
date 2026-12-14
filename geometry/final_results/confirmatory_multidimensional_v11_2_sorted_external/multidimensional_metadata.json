@@ -1,0 +1,233 @@
+{
+  "source_confirmatory_dir": "<DATA_ROOT>/thinkahead_results/confirmatory_task_spread_v11_1_sorted_only",
+  "outcome": "planning_decision_correct",
+  "graph_description_orders": "sorted_nodes_sorted_edges",
+  "min_feature_coverage": 0.9,
+  "external_item_metrics": [
+    "../thinkahead_project_semantic_ambiguity_v2/analysis/semantic_ambiguity/results/contrast_bbc_tfidf/item_metrics_sentence.csv",
+    "../thinkahead_project_semantic_ambiguity_v2/analysis/semantic_ambiguity/results/contrast_bbc_tfidf/item_metrics_masked_target.csv",
+    "../thinkahead_project_semantic_ambiguity_v2/analysis/semantic_ambiguity/results/contrast_bbc_tfidf/item_metrics_masked_all.csv"
+  ],
+  "common_sample_rows": 4513,
+  "common_sample_items": 54,
+  "common_sample_conditions": 32,
+  "note": "These are prespecified adjustment/sensitivity models. The task-context-spread coefficient remains the focal term; other coefficients are not a renewed discovery screen.",
+  "scaling": {
+    "z_task_context_spread": {
+      "mean": 0.19975641349553735,
+      "sd": 0.03906844910505429
+    },
+    "z_origin_degree": {
+      "mean": 2.569687569244405,
+      "sd": 0.8569696091628481
+    },
+    "z_origin_is_reward": {
+      "mean": 0.17925991579880346,
+      "sd": 0.38356980901344323
+    },
+    "z_decision_index": {
+      "mean": 7.22224684245513,
+      "sd": 5.521267753938776
+    },
+    "z_total_rewards": {
+      "mean": 5.873698205185021,
+      "sd": 1.3997252094092798
+    },
+    "z_prior_path_nodes": {
+      "mean": 7.22224684245513,
+      "sd": 5.521267753938776
+    },
+    "z_input_context_words": {
+      "mean": 301.67781963217374,
+      "sd": 110.60141129439246
+    },
+    "z_generic_spread": {
+      "mean": 0.5979059363009057,
+      "sd": 0.038100294034067644
+    },
+    "z_centroid_shift": {
+      "mean": 0.39705827029877167,
+      "sd": 0.02800107146430978
+    },
+    "z_relative_shift": {
+      "mean": 0.6672353632026256,
+      "sd": 0.06964984218410689
+    },
+    "z_energy_distance": {
+      "mean": 0.5406724751431478,
+      "sd": 0.042927270682403554
+    },
+    "z_knn_mixing": {
+      "mean": 0.288751384888101,
+      "sd": 0.0374935966283984
+    },
+    "z_label_char_length": {
+      "mean": 2.6317305561710613,
+      "sd": 1.8956804306702917
+    },
+    "z_label_unique_char_ratio": {
+      "mean": 0.9613286484547288,
+      "sd": 0.12157767076780163
+    },
+    "z_label_max_edit_similarity": {
+      "mean": 0.4830711278528695,
+      "sd": 0.04673111820489962
+    },
+    "z_label_prompt_occurrences": {
+      "mean": 4.7775315754487035,
+      "sd": 0.9784563582801379
+    },
+    "z_label_first_position_fraction": {
+      "mean": 0.09351967210837353,
+      "sd": 0.05324946555214225
+    },
+    "z_input_context_chars": {
+      "mean": 1506.4132506093508,
+      "sd": 603.2256799748167
+    },
+    "z_input_context_estimated_tokens": {
+      "mean": 376.9924662087303,
+      "sd": 150.80759312740753
+    },
+    "z_graph_description_words": {
+      "mean": 261.284511411478,
+      "sd": 112.22661213931606
+    },
+    "z_task_description_words": {
+      "mean": 40.393308220695765,
+      "sd": 6.885935239548682
+    },
+    "z_label_prompt_repetitions": {
+      "mean": 3.7775315754487035,
+      "sd": 0.9784563582801379
+    },
+    "z_label_prior_occurrences": {
+      "mean": 2.4857079547972525,
+      "sd": 1.193761775025372
+    },
+    "z_label_prior_repetitions": {
+      "mean": 1.4857079547972525,
+      "sd": 1.193761775025372
+    },
+    "z_label_repeat_density": {
+      "mean": 2.2003864906175994,
+      "sd": 1.0376185868620853
+    },
+    "z_label_mean_mention_gap": {
+      "mean": 53.15454243297141,
+      "sd": 30.564840139276384
+    },
+    "z_label_mention_span": {
+      "mean": 192.27077332151563,
+      "sd": 93.82937203157087
+    },
+    "z_label_unrelated_words": {
+      "mean": 170.34943496565478,
+      "sd": 92.65577841129097
+    },
+    "z_label_unrelated_fraction": {
+      "mean": 0.6229311770634852,
+      "sd": 0.09764014188052149
+    },
+    "z_label_unrelated_prefix_words": {
+      "mean": 88.70440948371372,
+      "sd": 71.16341237813832
+    },
+    "z_label_distractor_prefix_count": {
+      "mean": 30.107467316640815,
+      "sd": 8.291002472098276
+    },
+    "z_prior_unrelated_path_nodes": {
+      "mean": 6.637934854863727,
+      "sd": 5.207938203434085
+    },
+    "z_prior_unrelated_path_fraction": {
+      "mean": 0.8244504632658838,
+      "sd": 0.29875167670095476
+    },
+    "z_external_sentence_canonical_item": {
+      "mean": 16.142920452027475,
+      "sd": 10.196048733388885
+    },
+    "z_external_sentence_context_spread": {
+      "mean": 0.7868052155542048,
+      "sd": 0.008999032810062512
+    },
+    "z_external_sentence_theme_entropy": {
+      "mean": 0.7105184281842754,
+      "sd": 0.05727237066046328
+    },
+    "z_external_sentence_effective_themes": {
+      "mean": 5.17855252139107,
+      "sd": 0.6628061729057662
+    },
+    "z_external_sentence_connectedness": {
+      "mean": 0.6211338945272992,
+      "sd": 0.029545315950107155
+    },
+    "z_external_sentence_isolation": {
+      "mean": 0.3788661054727008,
+      "sd": 0.02954531595010716
+    },
+    "z_external_sentence_hubness": {
+      "mean": 10.432528251717262,
+      "sd": 2.0932030408515034
+    },
+    "z_external_masked_target_canonical_item": {
+      "mean": 16.142920452027475,
+      "sd": 10.196048733388885
+    },
+    "z_external_masked_target_context_spread": {
+      "mean": 0.8720046057328369,
+      "sd": 0.010843254366776117
+    },
+    "z_external_masked_target_theme_entropy": {
+      "mean": 0.8012802463021417,
+      "sd": 0.05426487172979458
+    },
+    "z_external_masked_target_effective_themes": {
+      "mean": 6.375431953031834,
+      "sd": 0.7404652323262603
+    },
+    "z_external_masked_target_connectedness": {
+      "mean": 0.8559918382889993,
+      "sd": 0.04345101863903693
+    },
+    "z_external_masked_target_isolation": {
+      "mean": 0.1440081617110007,
+      "sd": 0.043451018639036935
+    },
+    "z_external_masked_target_hubness": {
+      "mean": 10.4023930866386,
+      "sd": 3.590224008642398
+    },
+    "z_external_masked_all_canonical_item": {
+      "mean": 16.142920452027475,
+      "sd": 10.196048733388885
+    },
+    "z_external_masked_all_context_spread": {
+      "mean": 0.6585462264194238,
+      "sd": 0.01412497288357109
+    },
+    "z_external_masked_all_theme_entropy": {
+      "mean": 0.8428737437549653,
+      "sd": 0.01679475472980999
+    },
+    "z_external_masked_all_effective_themes": {
+      "mean": 6.969493846546285,
+      "sd": 0.2730033882650945
+    },
+    "z_external_masked_all_connectedness": {
+      "mean": 0.995927993471491,
+      "sd": 0.0010361534847046505
+    },
+    "z_external_masked_all_isolation": {
+      "mean": 0.0040720065285090295,
+      "sd": 0.0010361534847046574
+    },
+    "z_external_masked_all_hubness": {
+      "mean": 10.767117216928872,
+      "sd": 7.7736970389683595
+    }
+  }
+}

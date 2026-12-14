@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "config": {
+    "model": "gpt-4.1-2025-04-14",
+    "endpoint": "https://api.openai.com/v1/chat/completions",
+    "temperature": 0.1,
+    "max_tokens": 5000,
+    "timeout_seconds": 600,
+    "repeats": 3,
+    "design_seed": 20261027,
+    "bootstrap_seed": 20261028,
+    "bootstrap_draws": 10000,
+    "task_wording_id": 1,
+    "policies": [
+      "neutral_A",
+      "neutral_B",
+      "identifier_sorted"
+    ],
+    "prompt_source": "captured_historical_dspy_3.0.3"
+  },
+  "graphs_sha256": "c8801a313386d6dfb30ebf36a1e9bcf196455c6e2d8475743fb2c3a8b1e159ad",
+  "plan_sha256": "40f6ce4b835be676fcb9605f0fc2cb98c0a969eea68551d6eccb6deb83a02a6e",
+  "planned_calls": 1620,
+  "prompt_note": "Historical DSPy 3.0.3 system/user template recovered from submitted request logs; replay-checked against six saved initial prompts.",
+  "prompt_template_sha256": "04f2571bd221be9a4bc82516c2391b410fc5a5e3c84eeac866fdf3e5f9c78837",
+  "replication": "Three independent generations of task wording 1; no decoding seed sent.",
+  "ordering_unit": "Two sampled neutral permutations per graph, shared across labels and repeats."
+}

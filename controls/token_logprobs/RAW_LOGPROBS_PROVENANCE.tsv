@@ -1,0 +1,2 @@
+file_name	bytes	sha256	bundled	role
+logprobs.jsonl	856384274	345362811800ac4f501f6cda9bc77cb60209555d763ad8280b93d70d8c0a2f86	no	Raw top-20 API logprobs used to derive the submitted exact-token summaries

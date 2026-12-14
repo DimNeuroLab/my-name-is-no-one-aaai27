@@ -1,0 +1,18 @@
+{
+  "names": {
+    "n_recorded": 898,
+    "n_usable": 798,
+    "no_path": 0.111358574610245,
+    "reward_all": 0.6382410648000848,
+    "reward_completed": 0.7182211481083661,
+    "success": 0.23719376391982183
+  },
+  "numeric": {
+    "n_recorded": 888,
+    "n_usable": 888,
+    "no_path": 0.0,
+    "reward_all": 0.7638218575718576,
+    "reward_completed": 0.7638218575718576,
+    "success": 0.35923423423423423
+  }
+}

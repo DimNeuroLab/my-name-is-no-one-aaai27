@@ -1,0 +1,5 @@
+order_condition,responses_per_label,numeric_reward,names_reward,names_minus_numeric,ci95_low,ci95_high,numeric_length_limited,names_length_limited
+shared_neutral_A,270,69.04,62.30,-6.74,,,,
+shared_neutral_B,270,67.36,62.70,-4.66,,,,
+shared_neutral_pooled,540,68.20,62.50,-5.71,-9.77,-1.66,73,79
+identifier_sorted,270,70.02,63.34,-6.68,,,,

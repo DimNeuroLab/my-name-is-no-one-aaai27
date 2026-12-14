@@ -1,0 +1,51 @@
+{
+  "source": "counterfactual-contrast",
+  "backend": "hf-transformer",
+  "model": "BAAI/bge-large-en-v1.5",
+  "device": "cuda",
+  "seed": 42,
+  "n_contexts": 2280,
+  "n_items": 228,
+  "domains": [
+    "counterfactual_experiment",
+    "generic"
+  ],
+  "sets": [
+    "colors",
+    "numbers",
+    "objects",
+    "people",
+    "places"
+  ],
+  "requested_sets": [
+    "people",
+    "places",
+    "numbers",
+    "colors",
+    "objects"
+  ],
+  "counterfactual_base_sets": [
+    "people"
+  ],
+  "counterfactual_mode": "focal-only",
+  "common_items_only": false,
+  "contrast_common_items_only": true,
+  "context_candidate_cap": 200,
+  "min_context_tokens": 5,
+  "reasoning_style": "prose",
+  "contexts_cache": "<DATA_ROOT>/thinkahead_contexts/five_sets_bbc_10x10_peoplebase.csv",
+  "embedding_cache_dir": "<DATA_ROOT>/thinkahead_embeddings/five_sets_bbc_10x10_peoplebase_bge",
+  "representations": [
+    "sentence",
+    "masked_target",
+    "masked_all"
+  ],
+  "contexts_saved": false,
+  "embeddings_saved": false,
+  "clusters_requested": 10,
+  "neighbours": 10,
+  "cross_domain_transfer": true,
+  "number_subtype_analysis": true,
+  "number_subtype_min_class_contexts": 10,
+  "note": "synthetic is a control; prompt/reasoning are experiment-derived contexts"
+}

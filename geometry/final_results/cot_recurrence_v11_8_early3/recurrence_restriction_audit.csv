@@ -1,0 +1,9 @@
+table,check,passed,observed
+traces,set,True,numbers|people
+decisions,set,True,numbers|people
+traces,graph_description_order,True,sorted_nodes_sorted_edges
+decisions,graph_description_order,True,sorted_nodes_sorted_edges
+traces,people_graph_naming,True,names_naming
+traces,numbers_graph_naming,True,random_naming
+decisions,people_graph_naming,True,names_naming
+decisions,numbers_graph_naming,True,random_naming

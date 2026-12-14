@@ -1,0 +1,77 @@
+[
+  {
+    "path": "README.md",
+    "size_bytes": 8014,
+    "sha256": "f98682de31fbd02afedfb1d8413106a0198e8ed705402cf323996a209a87ab85"
+  },
+  {
+    "path": "VALIDATION.txt",
+    "size_bytes": 583,
+    "sha256": "8d9f9bce2468668ee48a52f3c9d947d92a8331506df881bb050e04050fa1cd75"
+  },
+  {
+    "path": "analyze.py",
+    "size_bytes": 8871,
+    "sha256": "1f8d08b51b26ab916af2fdee5b4766578a70ccd284a33f4fcd7eda146dec829b"
+  },
+  {
+    "path": "config.json",
+    "size_bytes": 423,
+    "sha256": "8c0b50b195e2a1a98c1c54bbdcaba82c1066e0a261949be9f35d697c8aae531f"
+  },
+  {
+    "path": "data/graphs.json",
+    "size_bytes": 440653,
+    "sha256": "822ac6090cc66ec10e05756ac4c910d2652d7584dc77797c96a81741390ac47d"
+  },
+  {
+    "path": "data/historical_prompt_replay.json",
+    "size_bytes": 24626,
+    "sha256": "5d24215d00a29d84e61c57f423c5fadece7cfaeb43557afdfdd9746f0dc0d294"
+  },
+  {
+    "path": "data/prompt_template.json",
+    "size_bytes": 1810,
+    "sha256": "1d14ed8eb8a20e7021bfe6ac60e7884e5ad1c3bc6cd665f19e76203a3b700e2b"
+  },
+  {
+    "path": "experiment.py",
+    "size_bytes": 18559,
+    "sha256": "984d422a34e4ef5285b06359c5b0c87a1291637bde66cedda4796a8ff234dccb"
+  },
+  {
+    "path": "plan/manifest.jsonl",
+    "size_bytes": 6754428,
+    "sha256": "bc61626c2838742cc66e6043d80be6085097551abb8919878671a1c6e3362995"
+  },
+  {
+    "path": "plan/metadata.json",
+    "size_bytes": 1133,
+    "sha256": "52e07a0d125678b2a3473e7f931cc5c7577184d279b218bf601959ca01d180a2"
+  },
+  {
+    "path": "plan/order_audit.json",
+    "size_bytes": 102753,
+    "sha256": "d3b14a6b9b80254eadc162e36909e05b55190ba6b0ab04e28383ae129ef06327"
+  },
+  {
+    "path": "requirements-analysis.txt",
+    "size_bytes": 15,
+    "sha256": "105a25c9a24a53a42b52ccc93f930e1ea4a88b42372d440ae7c1b82c3a8b2c64"
+  },
+  {
+    "path": "run_server.sh",
+    "size_bytes": 549,
+    "sha256": "1a40f2d8bc2edcf43c8a8c30eb638aaf09595f3f93b1f64a26ffac85b10fd3f2"
+  },
+  {
+    "path": "test_experiment.py",
+    "size_bytes": 7461,
+    "sha256": "e3f4e447aad342f005ebb4f23df15b84b3d31dab965ca790815dd808b5ce1c31"
+  },
+  {
+    "path": "verify_files.py",
+    "size_bytes": 585,
+    "sha256": "f6ede675dbf95bc2fd4b65277cf703e8f4972ab63f1ca70c3bfbf3edc531e1e7"
+  }
+]

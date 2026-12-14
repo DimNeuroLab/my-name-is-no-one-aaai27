@@ -1,0 +1,11 @@
+model_name,median_mistake_depth
+gpt-4.1-2025-04-14_CoT,20.0
+gpt-4.1-2025-04-14_Predict,16.0
+gpt-4o-2024-08-06_CoT,17.0
+gpt-4o-2024-08-06_Predict,17.0
+gpt-5-mini-2025-08-07_Reasoning,21.0
+llama3_CoT,17.0
+llama3_Predict,17.0
+llama4_CoT,16.0
+llama4_Predict,16.0
+o3-2025-04-16_Reasoning,22.0

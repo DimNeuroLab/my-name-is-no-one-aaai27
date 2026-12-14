@@ -1,0 +1,29 @@
+{
+  "status": "AUTHORIZED_READY_TO_LAUNCH",
+  "planned_calls": 1620,
+  "model": "gpt-6-luna",
+  "effort": "none",
+  "temperature": 0.1,
+  "max_output_tokens": 5000,
+  "workers": 4,
+  "retries": 0,
+  "design": "90graphs x2labels x3orders x3repeats;exactexistingphysicalgraphs,labelassignments,taskwordingandrow/neighbor/rewardorders.",
+  "output": "Remove reasoning-field declaration/template and start-field instruction from BOTHsystemanduser;request solution_path andcompleted only.",
+  "input_preservation": "Systemtaskobjectiveanduser task/graph bytes unchanged;onlyoutput-format instructionschange. No new solution hints.",
+  "comparison": "Matchednoneeffort/.1temperature/5000capagainstexistingvisibleCoTbatch. Earliercompletedbatchnotcontemporaneouslyrandomized;notpurearchitectureormediationtest.",
+  "authorization_status": "UserexplicitlyrequestedbothLunajobson2026-11-01",
+  "manifest_sha256": "6a46ee0e6d9cd88f2c69d2bee7f074b3f75d4428633e8f1a8d9d0a9a1ad587c3",
+  "dispatch_seed": 202611010280,
+  "instruction": "Return the solution_path field directly, followed by completed. Do not output a reasoning field, candidate routes, explanations, or checks.",
+  "original_field_declaration": "1. `reasoning` (str): \n2. `solution_path`",
+  "original_field_template": "[[ ## reasoning ## ]]\n{reasoning}\n\n",
+  "original_user_field_instruction": "starting with the field `[[ ## reasoning ## ]]`, then `[[ ## solution_path ## ]]`",
+  "scoring": "Samefrozenparserandvalid-prefixrewardasotherfullruns;answer-onlyadherencemeasuredseparately. Zero private reasoning tokens required by canary and collector.",
+  "source_hashes": {
+    "m3_exact_lookahead_20261030/run_luna_none_answer_only_full.py": "7ba2a7e87d504c3442b46fb3508013b646098fd0f9dc660fa1624ff8edf13551",
+    "luna_low_ordering_1620_20261031/manifest.jsonl": "6a62315795f70eebf4a3423e817716f759f879ee9ca49928597fe82b6bafcf2a",
+    "luna_low_ordering_1620_20261031/graphs.json": "822ac6090cc66ec10e05756ac4c910d2652d7584dc77797c96a81741390ac47d",
+    "m3_exact_lookahead_20261030/run_luna_none_visible_full.py": "389de141f155061b7f351b71a0c6d3345c50e6f42f815bd1154631aa8254edc9",
+    "m3_exact_lookahead_20261030/run_luna_none_visible_pilot.py": "68da65729c16664530de585eb8f1285953e30339dcede92c0f38b1d249adb408"
+  }
+}

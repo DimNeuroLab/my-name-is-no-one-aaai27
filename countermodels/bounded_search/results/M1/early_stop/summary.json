@@ -1,0 +1,12 @@
+{
+  "family": "early_stop",
+  "iterations": 2000,
+  "n_recorded": 888,
+  "n_usable": 888,
+  "no_path": 0.0,
+  "objective": 18.715097091338116,
+  "reward_all": 0.661257379194934,
+  "reward_completed": 0.661257379194934,
+  "seed": 42,
+  "success": 0.26463963963963966
+}

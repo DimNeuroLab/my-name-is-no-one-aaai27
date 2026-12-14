@@ -1,0 +1,33 @@
+# Paper plotting configuration
+# Update these to match your LaTeX document measurements and style.
+# TeX points: 1 in = 72.27 pt
+
+# Measured from LaTeX via: \the\textwidth and \the\columnwidth
+textwidth_pt: 469.75     # example: full-page text width in pt
+columnwidth_pt: 204.88    # example: single column width in pt
+
+# Base document font size in pt (e.g., 10pt, 11pt, 12pt)
+base_font_size_pt: 10
+
+# Scaling factors relative to base_font_size_pt
+# Adjust if titles/labels should be larger or smaller.
+# More conservative defaults to avoid oversized text.
+title_scale: 1.0
+label_scale: 1.0
+
+_tick_scale: 0.9  # deprecated, use tick_scale
+tick_scale: 0.9
+legend_scale: 0.9
+
+# Figure aspect: height = width * height_ratio (golden ratio ~ 0.62)
+height_ratio: 0.62
+
+# Typography
+usetex: false          # set true to use LaTeX rendering (requires TeX install)
+font_family: serif     # options: serif, sans-serif
+font_serif: ["Times", "Times New Roman", "STIX Two Text", "Latin Modern Roman"]
+font_sans_serif: ["Helvetica", "Arial"]
+
+# DPI for saved figures
+savefig_dpi: 300
+display_dpi: 200

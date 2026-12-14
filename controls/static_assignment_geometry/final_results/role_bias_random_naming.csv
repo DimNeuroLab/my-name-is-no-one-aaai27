@@ -1,0 +1,5 @@
+condition,role,mean_percentile,ks_p,n
+Numeric (placebo),anchor_current,0.5683641021591765,0.3852392372799178,36
+Numeric (placebo),true_target,0.5169060372788765,0.8497770894269158,36
+Numeric (placebo),default_target,0.4816687539597517,0.9749908983182632,36
+Numeric (placebo),false_target,0.21972396070249364,3.99804641085037e-09,36

@@ -1,0 +1,25 @@
+{
+  "module": "analysis.semantic_ambiguity.cot_first_repetition",
+  "source_recurrence_dir": "<DATA_ROOT>/thinkahead_results/cot_recurrence_v11_8_early3",
+  "config": {
+    "min_sentence_tokens": 8,
+    "min_sentence_gap": 3,
+    "semantic_enabled": false,
+    "semantic_threshold": 0.9,
+    "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "baseline_spline_df": 4,
+    "early_fraction": 0.25
+  },
+  "traces": 1772,
+  "sentence_steps": 149041,
+  "primary_event": "first exact substantive sentence recurrence",
+  "risk_set": "eligible substantive sentences through first event; non-events right-censored at final eligible sentence",
+  "baseline_hazard": "cubic B-spline of log(1 + eligible risk step), df=4",
+  "cluster": "paired_trace_key when available, otherwise trace_id",
+  "guardrails": [
+    "The first-repetition models separate recurrence onset from escalation to a severe loop.",
+    "Task-spread associations are observational.",
+    "Accuracy attenuation is post-treatment process accounting, not causal mediation.",
+    "Semantic thresholds require sensitivity analysis and are secondary to exact substantive recurrence."
+  ]
+}

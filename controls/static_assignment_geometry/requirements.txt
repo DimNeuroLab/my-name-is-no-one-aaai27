@@ -1,0 +1,6 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+requests>=2.28      # openai / voyage backends only
+networkx>=3.0       # validate.py isomorphism check only
+# sentence-transformers>=2.2   # uncomment for --backend sentence

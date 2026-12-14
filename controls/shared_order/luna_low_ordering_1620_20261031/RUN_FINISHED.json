@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-10-31T12:36:10.078455+00:00",
+  "phase": "finished",
+  "pid": 97382,
+  "planned": 1620,
+  "counts": {
+    "received": 1618,
+    "http_error": 2
+  },
+  "usage": {
+    "input_tokens": 1533531,
+    "output_tokens": 1463472,
+    "total_tokens": 2997003
+  },
+  "response_models": {
+    "gpt-6-luna": 1618
+  },
+  "all_received": false,
+  "technical_errors": 2
+}

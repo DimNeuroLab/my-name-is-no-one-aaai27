@@ -1,0 +1,26 @@
+Third-party material
+
+1. ThinkAhead maps and human participant data
+   Source: M. Eluchans, "Adaptive planning depth in human problem solving", Zenodo, 2024,
+   doi:10.5281/zenodo.14536992, accompanying Eluchans et al. (2025), Royal Society Open Science,
+   doi:10.1098/rsos.241161.
+   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+   Changes: the maps and trial records were extracted, reformatted, and combined with model outputs.
+   Files:
+     core_benchmark/experiment/task/thinkahead_maps/maps_main_exp.txt
+     core_benchmark/experiment/task/thinkahead_maps/exp_maps/
+     core_benchmark/data/subject_trial_data.csv
+     core_benchmark/results/subjects/path_analysis_results.csv
+     gemma4/route_audit/human_by_graph.csv (per-graph means)
+     core_benchmark/data/combined_df.csv and other tables in core_benchmark/data/ that contain
+     human trials, results/human_reference_participants.csv and
+     results/human_loo_graph_correlations.csv
+
+2. Tokenizer file
+   resources/o200k_base.tiktoken is the o200k_base encoding distributed with OpenAI's tiktoken
+   (https://github.com/openai/tiktoken), MIT License, Copyright (c) 2022 OpenAI, Shantanu Jain.
+
+3. BBC News corpus
+   D. Greene and P. Cunningham, "Practical Solutions to the Problem of Diagonal Dominance in Kernel
+   Document Clustering", ICML 2006. Article text is (c) BBC and is not included in this repository;
+   it is downloaded on demand by geometry/analysis/semantic_ambiguity/download_bbc_corpus.py.

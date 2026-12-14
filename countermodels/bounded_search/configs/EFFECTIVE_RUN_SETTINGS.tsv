@@ -1,0 +1,9 @@
+experiment	stage	parameter_count	seed	simulation_repetitions	objective
+M1	outcome-mixture fit	5 families; 2000 candidates per family	42	seeded deterministic transformations	weighted discrepancy over reward, completed reward, success, and no-path rate
+M2	individual grid	39 configs	20260719	1	mean normalized squared error across 6 aggregate metrics; see rank_models
+M2	best-family rerun	10 family winners	20260720	5	same rank_models objective
+M3	joint fit	80 screened; 10 finalists	71926 (final seed +100000)	1 screen; 10 final	mean normalized squared error over reward, completed reward, success, no-path, rho + 0.025 per active mechanism
+M4	Numeric-to-Names	100 screened; 10 finalists	20260719 (final +100000)	1 screen; 6 final	0.50 delta loss + 0.35 Names loss + 0.15 Numeric loss + 0.02 per active mechanism
+M5	both noisy	80 screened; 10 finalists	20260720 (final +100000)	1 screen; 6 final	0.30 Numeric + 0.30 Names + 0.40 delta + 0.012 active count per side
+M6	dynamic models	24 parameterizations	20260719	3	training-fold normalized MSE over reward, success, no-path, invalid, valid length; repeated 5-fold×10
+M7	held-out validation	all M2 family/parameter candidates	20260719 CV	precomputed M2 runs	training-fold normalized MSE over five metrics; repeated 5-fold×20

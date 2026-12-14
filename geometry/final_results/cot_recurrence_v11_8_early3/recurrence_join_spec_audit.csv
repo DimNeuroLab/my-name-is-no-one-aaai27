@@ -1,0 +1,5 @@
+join_spec,coverage,ambiguous_trace_keys,max_traces_per_key,score,selected
+set+graph_key+analysis_condition,0.0,0,1,0.0,False
+set+graph_key+task_desc_id+graph_description_order,0.32054176072234764,0,1,0.32054176072234764,False
+set+graph_key+task_desc_id,0.32054176072234764,0,1,0.32054176072234764,False
+set+graph_key,0.7388888888888889,180,10,0.508888888888889,True

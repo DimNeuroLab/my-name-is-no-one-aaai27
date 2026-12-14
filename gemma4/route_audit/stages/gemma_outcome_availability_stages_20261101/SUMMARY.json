@@ -1,0 +1,24 @@
+{
+  "responses": 7019,
+  "phase_counts": {
+    "native_strict_full": 3883,
+    "below_full_without_detected_complete_witness": 2886,
+    "saved_analysis_complete_lower_native": 87,
+    "native_full_reward_invalid_suffix": 6,
+    "later_designated_field_complete_lower_native": 156,
+    "only_post_answer_prose_complete_lower_native": 1
+  },
+  "verified_complete_but_lower_native": 244,
+  "availability_by_native_category": {
+    "unusable": 99,
+    "nonedge": 35,
+    "revisit": 99,
+    "legal_incomplete": 11
+  },
+  "unusable_with_saved_analysis_witness": 84,
+  "unusable_with_any_audited_witness": 99,
+  "external_last_parseable_improves": 172,
+  "external_last_parseable_worsens": 5,
+  "new_model_calls": 0,
+  "scope": "New join of existing witness cohorts and canonical native categories;not new recoveries or native performance improvements. No detected witness does not prove absent solution."
+}

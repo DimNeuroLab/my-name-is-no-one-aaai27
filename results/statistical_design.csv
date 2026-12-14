@@ -1,0 +1,12 @@
+analysis,observational_unit,matching_or_clustering,holdout_or_resampling,multiplicity
+main benchmark,model response,90 graph tasks and ten prompt variants,graph summaries and human leave-one-participant-out references,analysis-specific corrections in notebooks
+representation factorial,graph response,paired graph contrasts where available,graph bootstrap,Holm within declared contrast family
+high-powered Numeric-Names rerun,recorded or intended call as stated,graph and prompt variant accounting,graph bootstrap and paired graph analyses,analysis-specific corrections
+trajectory dynamics,matched Numeric-Names response pair,cluster bootstrap over graphs,graph-held-out folds for prediction,Holm within metric family
+sequence dependence,candidate transition within response,graph-held-out five-fold evaluation,held-out negative log likelihood per event,declared model comparison
+exact recurrence,matched Numeric-Names trace pair,paired graph/task comparison,5000 graph-pair bootstrap draws,reported paired interval
+geometry decision model,planning decision,random intercepts for item graph and analysis condition,balanced item resampling and item-held-out folds,predefined model family
+matched geometry recurrence,recurrence-discordant matched trace pair,conditional paired estimator,249 discordant pairs,reported model test
+serialization rescue,graph with complete factorial cells,paired graph contrasts,graph bootstrap,Holm within primary family
+continuation intervention,source trace crossed with branch,within-source paired contrasts,20000 source bootstrap/permutation draws,Holm within outcome family
+static assignment geometry,graph,identifier reassignment within graph,2000 shared permutation draws,Holm within outcome and globally

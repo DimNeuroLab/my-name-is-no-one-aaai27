@@ -1,0 +1,7 @@
+model,snapshot_or_alias,strategy,configured_temperature,temperature_sent,max_output_tokens,configured_reasoning_effort,reasoning_effort_sent,timeout_seconds,retries
+GPT-4.1,gpt-4.1-2025-04-14,Predict or CoT,0.1,0.1,20000,not applicable,not applicable,600,0
+GPT-4o,gpt-4o-2024-08-06,Predict or CoT,0.1,0.1,5000,not applicable,not applicable,600,0
+Llama 3,llama3,Predict or CoT,0.1,0.1,25000,not applicable,not applicable,6000,0
+Llama 4,llama4,Predict or CoT,0.1,0.1,50000,not applicable,not applicable,6000,0
+o3,o3-2025-04-16,reasoning-specialized,0.1,omitted (API default),20000,medium,omitted (API default),600,0
+GPT-5-mini,gpt-5-mini-2025-08-07,reasoning-specialized,0.1,omitted (API default),20000,not set,omitted (API default),600,0

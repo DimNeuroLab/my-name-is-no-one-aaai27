@@ -1,0 +1,9 @@
+check,observed,n_unique
+set,numbers|people,2.0
+graph_naming,names_naming|random_naming,2.0
+graph_description_order,sorted_nodes_sorted_edges,1.0
+model,gpt-4.1-2025-04-14,1.0
+strategy,CoTStrategy,1.0
+traces,1772,1772.0
+graphs,90,
+reasoning_nonempty_fraction,0.9435665914221218,

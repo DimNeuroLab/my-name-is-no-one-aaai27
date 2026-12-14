@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "My Name Is No One: code and data"
+type: software
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/DimNeuroLab/my-name-is-no-one-aaai27"
+authors:
+  - family-names: "Schäfer"
+    given-names: "Jaron"
+  - family-names: "Patania"
+    given-names: "Sabrina"
+  - family-names: "Pezzulo"
+    given-names: "Giovanni"
+  - family-names: "Ognibene"
+    given-names: "Dimitri"
+preferred-citation:
+  type: conference-paper
+  title: "My Name Is No One: How Information-Preserving Relabelings Break Chain-of-Thought Planning"
+  authors:
+    - family-names: "Schäfer"
+      given-names: "Jaron"
+    - family-names: "Patania"
+      given-names: "Sabrina"
+    - family-names: "Pezzulo"
+      given-names: "Giovanni"
+    - family-names: "Ognibene"
+      given-names: "Dimitri"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI-27"
+  year: 2027
+references:
+  - type: dataset
+    title: "Adaptive planning depth in human problem solving"
+    authors:
+      - family-names: "Eluchans"
+        given-names: "Mattia"
+    doi: "10.5281/zenodo.14536992"
+    year: 2024
+    license: CC-BY-4.0

@@ -1,0 +1,35 @@
+[
+  {
+    "case_id": 2136,
+    "event_index": 157,
+    "event_span": [
+      5434,
+      5539
+    ],
+    "path": [
+      8,
+      7,
+      1,
+      2,
+      3,
+      9,
+      10,
+      15,
+      14,
+      20,
+      26,
+      25,
+      30,
+      29,
+      28,
+      23,
+      17,
+      11,
+      6
+    ],
+    "literal_quote": "21 -> 19 -> 2 -> 17 -> 0 -> 10 -> 28 -> 23 -> 15 -> 6 -> 31 -> 18 -> 5 -> 30 -> 32 -> 12 -> 1 -> 14 -> 16",
+    "native_reward": 0.6666666666666666,
+    "raw_source": "gemma/results/google-gemma-4-26b-a4b-it/PredictStrategy/random_naming/sorted_nodes_sorted_edges/ids/1/results_20261025_063004.csv",
+    "raw_text_sha256": "b4de281195e9631ae1a1f00bb26e9aabdc29760916c48b5a44e957a9713441ac"
+  }
+]

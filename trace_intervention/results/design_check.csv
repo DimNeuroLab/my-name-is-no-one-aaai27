@@ -1,0 +1,6 @@
+check,value,reference,detail
+calls_completed,432.0,432.0,successful responses out of planned calls
+sources_with_all_branches,72.0,72.0,a partial source drops out of every paired contrast
+max_intervention_token_spread,6.0,0.0,largest within-source length mismatch across inserted branches
+prefix_tokens_mean,760.3055555555555,1024.0,mean stored-trace prefix length actually used
+serialization_balance_adjacency,18.0,18.0,adjacency versus incident graph rendering across pairs

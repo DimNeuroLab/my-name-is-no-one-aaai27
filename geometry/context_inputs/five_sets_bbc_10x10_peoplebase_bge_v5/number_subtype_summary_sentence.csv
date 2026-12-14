@@ -1,0 +1,10 @@
+number_subtype,contexts,items,context_spread,high_confidence_fraction
+quantity_other,115,43,0.6511589882484745,0.0
+percentage_rate,99,44,0.5997659954133168,1.0
+money,82,38,0.5983691906146492,1.0
+date_time,77,38,0.6373418676307245,1.0
+score_result,58,30,0.5716893172451603,1.0
+age,35,18,0.6083994633009453,1.0
+version_identifier,7,7,0.6610014325096494,1.0
+rank_ordinal,6,5,0.6364509582519531,1.0
+measurement,1,1,,1.0

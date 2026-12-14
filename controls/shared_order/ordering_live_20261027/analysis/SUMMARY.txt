@@ -1,0 +1,7 @@
+Status: final_complete_design
+Completed responses: 1620/1620; common complete graphs: 90/90.
+Model outputs without a usable path are scored zero, including length-limited outputs.
+API/transport failures are reported separately; intended-attempt zero-imputation is a sensitivity only.
+An incomplete run is provisional; common complete graphs may be a selected subset.
+Primary neutral label gap: -5.706 pp; unadjusted 95% CI [-9.768419312169293, -1.6571318342151926].
+Reward-shortfall ratios are not failure-risk ratios. Intervals spanning 1 do not establish equivalence.

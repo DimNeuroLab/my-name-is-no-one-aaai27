@@ -1,0 +1,12 @@
+{
+  "family": "combined",
+  "iterations": 2000,
+  "n_recorded": 888,
+  "n_usable": 787,
+  "no_path": 0.11373873873873874,
+  "objective": 0.9548909493650415,
+  "reward_all": 0.635267634809411,
+  "reward_completed": 0.7167949932792337,
+  "seed": 42,
+  "success": 0.2713963963963964
+}
