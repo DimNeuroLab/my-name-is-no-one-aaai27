@@ -11,6 +11,9 @@ chain-of-thought planning survives a change of node labels that keeps all task i
 replaced by people's names). This repository holds the task, prompts, model outputs, analysis code and
 the numbers reported in the paper and its supplement.
 
+The supplementary material (task, model and prompt details, the full experiment inventory and
+the additional analyses) is in [`supplement.pdf`](supplement.pdf).
+
 ## Quick check
 
 ```bash
